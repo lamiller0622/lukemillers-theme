@@ -122,6 +122,8 @@ const titleEl = $('#mixTitle');
 const dl      = $('#downloadLink');
 const cover   = $('#mixCover');
 const nowEl   = $('#nowPlaying');
+const wrap    = $('.wrap');
+const COVER_SHRINK_RANGE = 140; // px of list scroll over which the cover shrinks to half (mobile)
 const SCROLL_AFTER_INDEX = 5;
 
 let AUDIO_URL = "";
@@ -159,6 +161,18 @@ function qs(name){ const v=new URLSearchParams(location.search).get(name); retur
 function setQS(name,val){ const u=new URL(location.href); u.searchParams.set(name,val); history.replaceState(null,'',u.toString()); }
 
 
+
+/* =========================
+   UI: cover shrinks as the track list scrolls (mobile, via --cover-scale)
+   ========================= */
+let coverRaf = 0;
+function updateCoverScale(){
+  coverRaf = 0;
+  if (!wrap || !ul) return;
+  const t = Math.min(1, Math.max(0, ul.scrollTop / COVER_SHRINK_RANGE));
+  wrap.style.setProperty('--cover-scale', String(1 - 0.5 * t));
+}
+if (ul) ul.addEventListener('scroll', () => { if (!coverRaf) coverRaf = requestAnimationFrame(updateCoverScale); }, { passive: true });
 
 /* =========================
    UI: chapter list
@@ -272,6 +286,7 @@ async function loadMix(slug, opts={autoplay:false, keepTime:false}){
   // Build list immediately (old style)
   buildChapterList();
   highlight();
+  updateCoverScale();
 
   await new Promise(r => {
     if (audio.readyState >= 1) r();

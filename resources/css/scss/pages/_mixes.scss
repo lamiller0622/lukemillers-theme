@@ -398,10 +398,12 @@ video {
       display: block;
     }
 
+    // --cover-scale (1 → .5) is set from the track list's scroll position.
     .mix-cover {
-      width: min(70vw, 260px);
-      margin: 0 auto 20px;
+      width: calc(min(70vw, 260px) * var(--cover-scale, 1));
+      margin: 0 auto calc(20px * var(--cover-scale, 1));
       transform: none;
+      will-change: width;
     }
 
     .mix-body {
