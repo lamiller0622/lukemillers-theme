@@ -25,35 +25,42 @@
     <div class="player">
 
       <div class="mix-header">
-        <label for="mixPicker" class="small" style="opacity:.8; margin-right: 1rem">Choose Mix</label>
-        <select id="mixPicker" class="btn-primary" >
-        </select>
+        <label for="mixPicker" class="small">Choose Mix</label>
+        <select id="mixPicker" class="mix-select"></select>
       </div>
 
-      <h1 id="mixTitle">Mixes</h1>
+      <div class="mix-main">
+        <figure class="mix-cover">
+          <img id="mixCover" src="" alt="" width="724" height="724" hidden>
+        </figure>
 
-      <audio id="audio" preload="metadata" controls playsinline></audio>
+        <div class="mix-body">
+          <h1 id="mixTitle" class="sr-only">Mixes</h1>
 
-      <div class="controls">
-        <button id="prev" class="btn-primary icon-btn">
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M15 18l-6-6 6-6"></path>
-          </svg>
-          <span>Prev track</span>
-        </button>
-        <button id="next" class="btn-primary icon-btn">
-          <span>Next track</span>
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M9 6l6 6-6 6"></path>
-          </svg>
-        </button>
-        <div class="time"><span id="cur">00:00</span> / <span id="dur">—:—</span></div>
+          <audio id="audio" preload="metadata" controls playsinline></audio>
+
+          <div class="controls">
+            <button id="prev" class="btn-primary icon-btn">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 18l-6-6 6-6"></path>
+              </svg>
+              <span>Prev<span class="icon-btn__long"> track</span></span>
+            </button>
+            <button id="next" class="btn-primary icon-btn">
+              <span>Next<span class="icon-btn__long"> track</span></span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 6l6 6-6 6"></path>
+              </svg>
+            </button>
+            <a id="downloadLink" class="mix-download" href="https://lukemiller.io/wp-content/mixes_2024_faststart.m4a" download>
+              ⤓ Download
+            </a>
+          </div>
+
+          <p class="now-playing">Now playing: <strong id="nowPlaying"></strong></p>
+          <p class="time sr-only"><span id="cur">00:00</span> / <span id="dur">—:—</span></p>
+        </div>
       </div>
-
-      <a id="downloadLink" href="https://lukemiller.io/wp-content/mixes_2024_faststart.m4a" download
-         style="display:inline-block;margin-top:1rem;margin-bottom:1rem;margin-left:auto;text-decoration:none;border:1px solid #0002;padding:10px 12px;border-radius:10px">
-        ⤓ Download
-      </a>
     </div>
 
     <ul id="chapters" class="chapters"></ul>
@@ -113,6 +120,8 @@ const nextBtn = $('#next');
 const picker  = $('#mixPicker');
 const titleEl = $('#mixTitle');
 const dl      = $('#downloadLink');
+const cover   = $('#mixCover');
+const nowEl   = $('#nowPlaying');
 const SCROLL_AFTER_INDEX = 5;
 
 let AUDIO_URL = "";
@@ -167,6 +176,7 @@ function buildChapterList(){
 function highlight(){
   const idx = chapterIndexAt(audio.currentTime);
   [...ul.children].forEach((li,i)=>li.classList.toggle('active', i===idx));
+  if (nowEl && chapters[idx]) nowEl.textContent = chapters[idx][1];
   scrollActiveIntoView(idx);
 }
 
@@ -243,6 +253,11 @@ async function loadMix(slug, opts={autoplay:false, keepTime:false}){
   if (picker) picker.value = mix.slug;
   if (titleEl) titleEl.textContent = mix.title;
   if (dl) dl.href = mix.audioUrl;
+  if (cover) {
+    cover.hidden = !mix.artwork;
+    cover.src = mix.artwork || '';
+    cover.alt = mix.artwork ? `${mix.title} cover` : '';
+  }
 
   // Globals first, like old code
   AUDIO_URL = mix.audioUrl;
@@ -256,6 +271,7 @@ async function loadMix(slug, opts={autoplay:false, keepTime:false}){
 
   // Build list immediately (old style)
   buildChapterList();
+  highlight();
 
   await new Promise(r => {
     if (audio.readyState >= 1) r();

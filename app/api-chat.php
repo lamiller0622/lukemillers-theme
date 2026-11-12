@@ -110,13 +110,23 @@ GUIDELINES FOR RESPONSES:
 - Don't make up information about Luke that isn't provided above
 PROMPT;
 
-    $history = array_map(function($msg) {
+    // Prior conversation turns sent by the front end (optional).
+    $history = $request->get_param('history');
+    $history = is_array($history) ? $history : [];
+
+    $history = array_values(array_filter(array_map(function($msg) {
+        if (!is_array($msg) || !isset($msg['role'], $msg['content'])) {
+            return null;
+        }
+        $role = sanitize_text_field($msg['role']);
+        if (!in_array($role, ['user', 'assistant'], true)) {
+            return null;
+        }
         return [
-            'role'    => sanitize_text_field($msg['role']),
+            'role'    => $role,
             'content' => sanitize_text_field($msg['content']),
         ];
-    }, $history);
-
+    }, array_slice($history, -10))));
 
     $response = wp_remote_post('https://api.openai.com/v1/chat/completions', [
         'headers' => [

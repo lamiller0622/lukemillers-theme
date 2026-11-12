@@ -182,3 +182,270 @@ video {
     }
   }
 }
+
+/* -------------------------------------------------------------------------
+ | Audio mixes page: light panel over the Vanta rings background
+ | (Claude Design "Mixes Page" canvas)
+ | ---------------------------------------------------------------------- */
+.page-template-mixes {
+  $panel: #d6d8d0;
+  $panel-line: #b9bbb3;
+  $label: #4d5a52;
+  $time: #1f5f5b;
+  $hover: rgba(10, 47, 30, .06);
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .wrap {
+    max-width: 900px;
+    background: $panel;
+  }
+
+  .player {
+    background: $panel;
+    backdrop-filter: none;
+    border-bottom: 1px solid $panel-line;
+    padding: 32px 28px 16px;
+  }
+
+  .mix-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 28px;
+
+    .small {
+      font-size: 17px;
+      color: $label;
+      opacity: 1;
+    }
+  }
+
+  .mix-select {
+    width: min(430px, 100%);
+    height: 44px;
+    padding: 0 14px;
+    background: $text-dark;
+    color: #fff;
+    border: 0;
+    border-radius: 0;
+    font: inherit;
+    font-size: 17px;
+    cursor: pointer;
+  }
+
+  .mix-main {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 36px;
+    align-items: center;
+  }
+
+  .mix-cover {
+    margin: 0;
+    transform: rotate(-2deg);
+    transition: transform .3s cubic-bezier(.22, .61, .36, 1);
+
+    &:hover {
+      transform: rotate(0deg) translateY(-2px);
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, .28);
+    }
+
+    &:has(img[hidden]) {
+      display: none;
+    }
+  }
+
+  .mix-main:has(.mix-cover img[hidden]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mix-body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+  }
+
+  audio {
+    width: 100%;
+    height: 60px;
+    margin: 0;
+  }
+
+  .controls {
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 0;
+
+    .btn-primary {
+      height: 44px;
+      padding: 0 14px;
+      margin: 0;
+      font-size: 17px;
+      border: 0;
+      border-radius: 0;
+      transition: background .2s;
+
+      &:hover {
+        background: $dark-teal;
+      }
+    }
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  .mix-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 48px;
+    padding: 0 14px;
+    margin-left: auto;
+    background: transparent;
+    color: $text-dark;
+    border: 1px solid #a9aba3;
+    border-radius: 6px;
+    font-size: 17px;
+    text-decoration: none;
+    transition: background .2s;
+
+    &:hover {
+      background: $hover;
+      color: $text-dark;
+    }
+  }
+
+  .now-playing {
+    margin: 0;
+    color: $label;
+    font-size: 15px;
+
+    strong {
+      font-weight: 500;
+      color: $text-dark;
+    }
+  }
+
+  .chapters {
+    background: $panel;
+    padding: 16px 18px 60px;
+
+    li {
+      gap: 14px;
+      padding: 13px 10px;
+      margin: 0;
+      border-radius: 0;
+      font-size: 17px;
+      transition: background .15s;
+
+      &:hover {
+        background: $hover;
+      }
+
+      button.jump {
+        color: $time;
+        flex: none;
+      }
+
+      &.active {
+        background: transparent;
+        font-weight: 600;
+      }
+    }
+  }
+
+  @media (max-width: 767px) {
+    .player {
+      padding: 20px 16px 12px;
+    }
+
+    .mix-header {
+      display: block;
+      margin-bottom: 20px;
+
+      .small {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+      }
+    }
+
+    .mix-select {
+      width: 100%;
+    }
+
+    .mix-main {
+      display: block;
+    }
+
+    .mix-cover {
+      width: min(70vw, 260px);
+      margin: 0 auto 20px;
+      transform: none;
+    }
+
+    .mix-body {
+      gap: 14px;
+    }
+
+    audio {
+      height: 52px;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+
+      .btn-primary {
+        justify-content: center;
+        font-size: 17px;
+        padding: 0 14px;
+      }
+
+      .icon-btn > span {
+        display: inline;
+      }
+
+      .icon-btn span.icon-btn__long {
+        display: none;
+      }
+    }
+
+    .mix-download {
+      grid-column: 1 / -1;
+      justify-content: center;
+      height: 44px;
+      margin-left: 0;
+    }
+
+    .chapters {
+      padding: 8px 12px 60px;
+
+      li {
+        font-size: 15px;
+        padding: 11px 4px;
+      }
+    }
+  }
+}
