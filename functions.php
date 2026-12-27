@@ -51,7 +51,7 @@ Application::configure()
 |
 */
 
-collect(['setup', 'filters', 'mixes'])
+collect(['setup', 'filters', 'mixes', 'recipes', 'recipe-importer'])
     ->each(function ($file) {
         if (! locate_template($file = "app/{$file}.php", true, true)) {
             wp_die(

@@ -1,0 +1,1443 @@
+@use "../globals" as *;
+
+// ---------------------------------------------------------------------------
+// Recipes: the archive (rc-*) and the single recipe (rd-*).
+//
+// Everything is scoped to .recipes-page so it neither leaks into nor inherits
+// from the other pages' global rules. One breakpoint: up to $rc-phone is the
+// phone layout (list cards, tabs), above it the desktop layout (grid, columns).
+// ---------------------------------------------------------------------------
+
+$rc-ease: cubic-bezier(.22, .61, .36, 1);
+$rc-phone: 767px;
+$rc-menu-clear: 1299px; // below this the fixed menu button sits over the page column
+$rc-muted: #3d4a42;
+$rc-accent-text: #00585b;
+$rc-hover: #f4efe9;
+$rc-hover-soft: #fbf8f4;
+$rc-line: rgba($text-dark, .15);
+
+@mixin rc-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@mixin rc-no-scrollbar {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+// The mixes player locks body scrolling for the whole site stylesheet; recipe
+// pages scroll normally (and the phone tabs need the page itself to scroll to stick).
+body.post-type-archive-recipe,
+body.single-recipe {
+  overflow: visible;
+  background: $light;
+}
+
+@keyframes chef-stir {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-1px); }
+  50% { transform: translateX(-2px); }
+  75% { transform: translateX(-1px); }
+}
+
+@keyframes chef-steam {
+  0%, 100% { transform: translateY(0); opacity: .75; }
+  50% { transform: translateY(-1px); opacity: .35; }
+}
+
+.recipes-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  color: $text-dark;
+  font-family: "Rubik", sans-serif;
+  background-color: $light;
+  background-image:
+    linear-gradient(rgba($text-dark, .07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba($text-dark, .07) 1px, transparent 1px);
+  background-size: 56px 28px, 56px 56px;
+
+  @media (max-width: $rc-phone) {
+    background-size: 48px 24px, 48px 48px;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  li {
+    margin: 0;
+  }
+
+  a {
+    color: $primary;
+
+    &:hover {
+      color: $dark-teal;
+    }
+  }
+
+  :is(a, button, input):focus-visible {
+    outline: 3px solid $primary;
+    outline-offset: 2px;
+  }
+
+  // ----- Shared pieces -----------------------------------------------------
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 40px;
+    margin: 0;
+    padding: 0 16px;
+    background: $text-dark;
+    color: #fff;
+    border: 0;
+    font-size: 15px;
+    text-decoration: none;
+    transition: background .5s $rc-ease;
+
+    &:hover {
+      background: $primary;
+      color: #fff;
+    }
+
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+
+  .chef-bot {
+    display: block;
+    overflow: visible;
+    image-rendering: pixelated;
+  }
+
+  .chef-stir {
+    animation: chef-stir 1.2s steps(1) infinite;
+  }
+
+  .chef-steam {
+    animation: chef-steam 1.6s steps(1) infinite;
+  }
+
+  .rc-floor {
+    height: 72px;
+    background: repeating-linear-gradient(84deg, $text-dark 0 2px, $light 2px 50px);
+    border-top: 2px solid $text-dark;
+
+    @media (max-width: $rc-phone) {
+      height: 48px;
+      background: repeating-linear-gradient(84deg, $text-dark 0 2px, $light 2px 40px);
+    }
+  }
+
+  // Striped stand-ins for recipes without a photo.
+  .rc-tone-1 { background: repeating-linear-gradient(135deg, #e9b9a3 0 14px, #e4ad94 14px 28px); }
+  .rc-tone-2 { background: repeating-linear-gradient(135deg, #e8dcae 0 14px, #e1d39f 14px 28px); }
+  .rc-tone-3 { background: repeating-linear-gradient(135deg, #b9d3c9 0 14px, #accabe 14px 28px); }
+  .rc-tone-4 { background: repeating-linear-gradient(135deg, #d6cbbf 0 14px, #cdc0b2 14px 28px); }
+
+  // Icons (inline SVG from the recipe's Icon field) sit on a flat version of the
+  // same tone. The pixel icons are drawn on a 20 × 20 grid, so sizes are whole
+  // multiples of 20px and every pixel of the drawing stays square.
+  .rc-photo--icon {
+    display: grid;
+    place-items: center;
+
+    &.rc-tone-1 { background: #f3d9cc; }
+    &.rc-tone-2 { background: #f2eaca; }
+    &.rc-tone-3 { background: #d4e5dd; }
+    &.rc-tone-4 { background: #e7dfd6; }
+  }
+
+  .rc-icon,
+  .rd-icon,
+  .rd-thumb-icon {
+    display: block;
+    flex: none;
+
+    // The SVG's own width and height attributes give way to the wrapper.
+    svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .rc-icon {
+    width: 120px;
+    height: 120px;
+    transition: transform .2s steps(2);
+
+    @media (max-width: $rc-phone) {
+      width: 60px;
+      height: 60px;
+    }
+  }
+
+  .rd-icon {
+    width: 240px;
+    height: 240px;
+
+    @media (max-width: $rc-phone) {
+      width: 120px;
+      height: 120px;
+    }
+  }
+
+  .rd-thumb-icon {
+    width: 40px;
+    height: 40px;
+
+    @media (max-width: $rc-phone) {
+      width: 60px;
+      height: 60px;
+    }
+  }
+
+  .rc-img,
+  .rd-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+  }
+
+  // ===========================================================================
+  // Archive
+  // ===========================================================================
+
+  .rc-main {
+    flex: 1;
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 40px 24px 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    @media (max-width: $rc-phone) {
+      max-width: 480px;
+      padding: 20px 16px 32px;
+      gap: 16px;
+    }
+  }
+
+  .rc-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "home   bot"
+      "title  bot"
+      "chips  bot"
+      "search bot"
+      "count  bot";
+    column-gap: 24px;
+    row-gap: 16px;
+    align-items: start;
+
+    // Phone: the home button shares the top row with the fixed menu button,
+    // then the title sits beside the robot, then search and chips full width.
+    @media (max-width: $rc-phone) {
+      grid-template-areas:
+        "home   home"
+        "title  bot"
+        "count  bot"
+        "search search"
+        "chips  chips";
+      grid-template-rows: auto 1fr auto auto auto;
+      column-gap: 8px;
+      row-gap: 14px;
+    }
+  }
+
+  .rc-home {
+    grid-area: home;
+    justify-self: start;
+  }
+
+  .rc-heading {
+    grid-area: title;
+    margin: 0;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.15;
+
+    @media (max-width: $rc-phone) {
+      align-self: end;
+      font-size: 32px;
+      line-height: 1.1;
+    }
+  }
+
+  .rc-bot {
+    grid-area: bot;
+    align-self: end;
+    width: 204px;
+    height: 238px;
+
+    @media (max-width: $rc-phone) {
+      width: 120px;
+      height: 140px;
+    }
+  }
+
+  .rc-chips {
+    grid-area: chips;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    @media (max-width: $rc-phone) {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin: 0 -16px;
+      padding: 2px 16px 6px;
+      @include rc-no-scrollbar;
+    }
+  }
+
+  .rc-chip {
+    flex: none;
+    height: 36px;
+    padding: 0 14px;
+    border: 1px solid $text-dark;
+    border-radius: 0;
+    background: #fff;
+    color: $text-dark;
+    font: inherit;
+    font-size: 15px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background .3s $rc-ease, color .3s $rc-ease;
+
+    &:hover {
+      background: $rc-hover;
+    }
+
+    &--on,
+    &--on:hover {
+      background: $text-dark;
+      color: #fff;
+    }
+  }
+
+  .rc-search-wrap {
+    grid-area: search;
+    width: 100%;
+    max-width: 420px;
+
+    @media (max-width: $rc-phone) {
+      max-width: none;
+      margin-top: 2px;
+    }
+  }
+
+  .rc-search {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid $text-dark;
+    border-radius: 0;
+    background: #fff;
+    color: $text-dark;
+    font: inherit;
+    font-size: 16px;
+    appearance: none;
+
+    &:focus,
+    &:focus-visible {
+      outline: 2px solid $primary;
+      outline-offset: 1px;
+    }
+
+    @media (max-width: $rc-phone) {
+      height: 44px;
+    }
+  }
+
+  .rc-count {
+    grid-area: count;
+    margin: 0;
+    font-size: 14px;
+    color: $rc-muted;
+    font-variant-numeric: tabular-nums;
+
+    @media (max-width: $rc-phone) {
+      padding-bottom: 6px;
+    }
+  }
+
+  .rc-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+    gap: 24px;
+
+    @media (max-width: $rc-phone) {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+
+  .rc-item {
+    display: flex;
+    position: relative;
+  }
+
+  .rc-card {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid $text-dark;
+    color: $text-dark;
+    text-decoration: none;
+    transition: transform .3s $rc-ease;
+
+    &:hover {
+      color: $text-dark;
+    }
+
+    &--pinned {
+      border-color: $primary;
+      box-shadow: inset 0 0 0 1px $primary;
+    }
+
+    @media (min-width: $rc-phone + 1) {
+      &:hover {
+        transform: translateY(-3px);
+
+        .rc-photo {
+          transform: scale(1.05);
+        }
+
+        // An icon hops instead of zooming, which would blur its pixels.
+        .rc-photo--icon {
+          transform: none;
+        }
+
+        .rc-icon {
+          transform: translateY(-8px);
+        }
+      }
+    }
+
+    @media (max-width: $rc-phone) {
+      flex-direction: row;
+      align-items: center;
+      gap: 12px;
+      padding: 10px;
+
+      &:hover,
+      &:active {
+        background: $rc-hover-soft;
+      }
+
+      // Room for the pin badge.
+      &--pinned {
+        padding-right: 64px;
+      }
+    }
+  }
+
+  .rc-frame {
+    margin: 10px 10px 0;
+    border: 5px solid $text-dark;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: $light-gray;
+
+    @media (max-width: $rc-phone) {
+      flex: none;
+      width: 84px;
+      height: 84px;
+      margin: 0;
+      border-width: 3px;
+      aspect-ratio: auto;
+    }
+  }
+
+  .rc-photo {
+    width: 100%;
+    height: 100%;
+    transition: transform .4s $rc-ease;
+  }
+
+  .rc-body {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 16px 18px;
+
+    @media (max-width: $rc-phone) {
+      gap: 5px;
+      padding: 0;
+    }
+  }
+
+  .rc-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+
+    @media (max-width: $rc-phone) {
+      gap: 4px;
+    }
+  }
+
+  .rc-tag {
+    padding: 2px 8px;
+    border: 1px solid $primary;
+    color: $rc-accent-text;
+    font-size: 12px;
+    line-height: 1.4;
+    white-space: nowrap;
+
+    @media (max-width: $rc-phone) {
+      padding: 1px 6px;
+      font-size: 11px;
+    }
+  }
+
+  .rc-title {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.25;
+
+    @media (max-width: $rc-phone) {
+      font-size: 16px;
+    }
+  }
+
+  .rc-meta {
+    margin: 0;
+    font-size: 14px;
+    color: $rc-muted;
+    font-variant-numeric: tabular-nums;
+
+    @media (max-width: $rc-phone) {
+      font-size: 13px;
+    }
+  }
+
+  // Pinned badge. Set from the "Pinned" recipe category, so it is not a control.
+  .rc-pin {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    background: $primary;
+    border: 1px solid $primary;
+    color: #fff;
+    pointer-events: none;
+
+    @media (max-width: $rc-phone) {
+      top: 50%;
+      right: 10px;
+      width: 44px;
+      height: 44px;
+      transform: translateY(-50%);
+    }
+  }
+
+  .rc-empty {
+    margin: 0;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid $text-dark;
+    font-size: 16px;
+
+    @media (max-width: $rc-phone) {
+      padding: 18px;
+      font-size: 15px;
+    }
+  }
+
+  // ===========================================================================
+  // Single recipe
+  // ===========================================================================
+
+  .rd-main {
+    flex: 1;
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 40px 24px 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+
+    // Line the top row up with the fixed menu button instead of running under it.
+    @media (max-width: $rc-menu-clear) {
+      padding-top: 18px;
+    }
+
+    @media (max-width: $rc-phone) {
+      max-width: 480px;
+      padding: 0 16px 32px;
+      gap: 16px;
+    }
+  }
+
+  .rd-h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.2;
+
+    @media (max-width: $rc-phone) {
+      font-size: 20px;
+    }
+  }
+
+  .rd-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+
+    @media (max-width: $rc-menu-clear) {
+      padding-right: 48px;
+    }
+
+    @media (max-width: $rc-phone) {
+      padding: 20px 48px 0 0;
+    }
+  }
+
+  .rd-top-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    @media (max-width: $rc-phone) {
+      display: none;
+    }
+  }
+
+  .rd-ghost {
+    display: inline-flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 14px;
+    background: #fff;
+    color: $text-dark;
+    border: 1px solid $text-dark;
+    border-radius: 0;
+    font: inherit;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+
+    &:hover {
+      background: $rc-hover;
+      color: $text-dark;
+    }
+  }
+
+  // ----- Hero ----------------------------------------------------------------
+
+  .rd-hero {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+    gap: 40px;
+    align-items: center;
+
+    @media (max-width: $rc-phone) {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 20px;
+    }
+  }
+
+  .rd-frame {
+    border: 5px solid $text-dark;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: $light-gray;
+
+    // Phone: full-bleed photo with rules above and below.
+    @media (max-width: $rc-phone) {
+      margin: 0 -16px;
+      border-width: 5px 0;
+    }
+  }
+
+  .rd-photo {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+    transition: transform .4s $rc-ease;
+  }
+
+  .rd-frame:hover .rd-photo {
+    transform: scale(1.05);
+  }
+
+  // No photo yet: the chef keeps the frame company on desktop; on phones the
+  // frame steps aside so the recipe starts straight away.
+  .rd-hero--no-photo {
+    .rd-frame:hover .rd-photo {
+      transform: none;
+    }
+
+    @media (max-width: $rc-phone) {
+      .rd-frame {
+        display: none;
+      }
+    }
+  }
+
+  // Icon instead of a photo: no zoom, and on phones a short band rather than
+  // a full 4:3 frame so the recipe still starts near the top.
+  .rd-hero--icon {
+    .rd-frame:hover .rd-photo {
+      transform: none;
+    }
+
+    @media (max-width: $rc-phone) {
+      .rd-frame {
+        aspect-ratio: auto;
+        height: 160px;
+      }
+    }
+  }
+
+  .rd-bot {
+    width: 34%;
+    height: auto;
+  }
+
+  .rd-hero-text {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .rd-kicker {
+    margin: 0;
+    font-size: 14px;
+    color: $rc-accent-text;
+
+    a {
+      color: inherit;
+      text-decoration: none;
+
+      &:hover {
+        color: inherit;
+        text-decoration: underline;
+      }
+    }
+
+    @media (max-width: $rc-phone) {
+      font-size: 13px;
+    }
+  }
+
+  .rd-title {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.1;
+    text-wrap: balance;
+
+    @media (max-width: $rc-phone) {
+      margin-top: -6px;
+      font-size: 30px;
+    }
+  }
+
+  .rd-intro {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.6;
+    text-wrap: pretty;
+
+    @media (max-width: $rc-phone) {
+      font-size: 16px;
+    }
+  }
+
+  .rd-stats {
+    margin: 8px 0 0;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    background: #fff;
+    border: 1px solid $text-dark;
+
+    div {
+      padding: 12px 14px;
+      border-right: 1px solid rgba($text-dark, .2);
+
+      &:last-child {
+        border-right: 0;
+      }
+    }
+
+    dt {
+      font-size: 12px;
+      color: $rc-muted;
+    }
+
+    dd {
+      margin: 2px 0 0;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.25;
+      font-variant-numeric: tabular-nums;
+    }
+
+    // The rest of a longer line: "3 of them unattended in the oven".
+    small {
+      display: block;
+      margin-top: 4px;
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.35;
+      color: $rc-muted;
+    }
+
+    @media (max-width: $rc-phone) {
+      margin-top: 0;
+
+      div { padding: 10px 8px; }
+      dt { font-size: 11px; }
+      dd { font-size: 15px; }
+      small { font-size: 12px; }
+    }
+  }
+
+  // ----- Tabs (phone only, once the script has taken over) -------------------
+
+  .rd-tabs,
+  .rd-tabs-sentinel {
+    display: none;
+  }
+
+  @media (max-width: $rc-phone) {
+    &.is-enhanced {
+      .rd-tabs-sentinel {
+        display: block;
+        height: 0;
+        margin-bottom: -16px; // cancel the column gap it would add
+      }
+
+      .rd-tabs {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 0 -16px;
+        padding: 0 16px;
+        background: $light;
+        border-bottom: 2px solid $text-dark;
+        transition: padding-right .2s $rc-ease;
+
+        // Stuck to the top: leave the corner to the fixed menu button.
+        &.is-stuck {
+          padding-right: 72px;
+        }
+      }
+
+      .rd-panel--off {
+        display: none;
+      }
+
+      // The tabs name the panels, so their headings are for screen readers only.
+      .rd-panel-title {
+        @include rc-visually-hidden;
+      }
+    }
+  }
+
+  .rd-tab {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: -2px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-bottom: 4px solid transparent;
+    border-radius: 0;
+    color: $rc-muted;
+    font: inherit;
+    font-size: 16px;
+    cursor: pointer;
+
+    &[aria-selected="true"] {
+      color: $text-dark;
+      font-weight: 600;
+      border-bottom-color: $primary;
+    }
+
+    &:focus-visible {
+      outline-offset: -3px;
+    }
+  }
+
+  .rd-badge {
+    padding: 1px 6px;
+    border: 1px solid currentColor;
+    font-size: 12px;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+
+  // ----- Ingredients + method ------------------------------------------------
+
+  .rd-cols {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    align-items: flex-start;
+
+    @media (max-width: $rc-phone) {
+      flex-direction: column;
+      flex-wrap: nowrap;
+      align-items: stretch;
+      gap: 16px;
+    }
+  }
+
+  .rd-ing-card {
+    flex: 1 1 320px;
+    min-width: 0;
+    background: #fff;
+    border: 1px solid $text-dark;
+    padding: 24px;
+
+    @media (max-width: $rc-phone) {
+      flex: none;
+      padding: 0;
+      background: none;
+      border: 0;
+    }
+  }
+
+  .rd-ing-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+
+    @media (max-width: $rc-phone) {
+      margin-bottom: 0;
+    }
+  }
+
+  .rd-servings {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    @media (max-width: $rc-phone) {
+      flex: 1 1 100%;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 4px 0 6px;
+    }
+  }
+
+  .rd-servings-label {
+    min-width: 84px;
+    text-align: center;
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+
+    strong {
+      font-weight: 600;
+    }
+
+    @media (max-width: $rc-phone) {
+      font-size: 16px;
+    }
+  }
+
+  .rd-step-btn {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    background: $text-dark;
+    color: #fff;
+    border: 0;
+    border-radius: 0;
+    font: inherit;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover {
+      background: $primary;
+    }
+
+    &:disabled {
+      background: $dark-gray;
+      cursor: default;
+    }
+
+    @media (max-width: $rc-phone) {
+      width: 44px;
+      height: 44px;
+      font-size: 22px;
+    }
+  }
+
+  // Sub-heading inside the ingredients or method ("Marinade", "Final assembly").
+  .rd-group {
+    margin: 18px 0 2px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: $rc-accent-text;
+  }
+
+  .rd-ing-head + .rd-group {
+    margin-top: 10px;
+  }
+
+  .rd-ing-list,
+  .rd-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .rd-ing {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 10px 0;
+    border-bottom: 1px solid $rc-line;
+    font-size: 16px;
+    line-height: 1.45;
+    cursor: pointer;
+
+    input {
+      flex: none;
+      width: 18px;
+      height: 18px;
+      margin: 2px 0 0;
+      accent-color: $primary;
+      cursor: pointer;
+    }
+
+    &--done .rd-ing-text {
+      text-decoration: line-through;
+      color: #5b655f;
+    }
+
+    @media (max-width: $rc-phone) {
+      padding: 13px 0;
+
+      input {
+        width: 22px;
+        height: 22px;
+        margin: 0;
+      }
+    }
+  }
+
+  .rd-ing-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .rd-amt {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .rd-hint {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: $rc-muted;
+
+    @media (max-width: $rc-phone) {
+      display: none;
+    }
+  }
+
+  .rd-method {
+    flex: 999 1 480px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    @media (max-width: $rc-phone) {
+      flex: none;
+    }
+  }
+
+  .rd-method-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    .rd-group {
+      margin: 8px 0 -4px;
+    }
+
+    .rd-method-head + .rd-group {
+      margin-top: 0;
+    }
+
+    @media (max-width: $rc-phone) {
+      gap: 10px;
+
+      .rd-group:first-of-type {
+        margin-top: 4px;
+      }
+    }
+  }
+
+  .rd-method-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .rd-progress {
+    font-size: 14px;
+    color: $rc-muted;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .rd-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    @media (max-width: $rc-phone) {
+      gap: 10px;
+    }
+  }
+
+  .rd-step {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 16px;
+    width: 100%;
+    padding: 18px 16px;
+    background: #fff;
+    border: 1px solid $text-dark;
+    border-radius: 0;
+    color: $text-dark;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+
+    &:hover {
+      background: $rc-hover-soft;
+    }
+
+    &--done {
+      background: #f0ebe4;
+
+      .rd-num {
+        background: $primary;
+        border-color: $primary;
+        color: #fff;
+      }
+
+      .rd-step-text {
+        color: #4a5650;
+      }
+    }
+
+    @media (max-width: $rc-phone) {
+      grid-template-columns: 36px minmax(0, 1fr);
+      gap: 12px;
+      padding: 14px 12px;
+    }
+  }
+
+  .rd-num {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border: 1px solid $text-dark;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+
+    @media (max-width: $rc-phone) {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  .rd-step-text {
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+
+    @media (max-width: $rc-phone) {
+      font-size: 15px;
+      line-height: 1.55;
+    }
+  }
+
+  // ----- Notes ---------------------------------------------------------------
+
+  .rd-notes {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-top: 12px;
+    padding: 20px 22px;
+    background: #fff;
+    border: 1px solid $primary;
+
+    ul {
+      list-style: disc;
+      margin: 0;
+      padding-left: 18px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: $rc-phone) {
+      gap: 14px;
+      margin-top: 0;
+      padding: 16px;
+
+      ul {
+        font-size: 14px;
+      }
+    }
+  }
+
+  .rd-notes-bot {
+    flex: none;
+
+    svg {
+      display: block;
+      width: 56px;
+      height: 56px;
+      image-rendering: pixelated;
+    }
+
+    @media (max-width: $rc-phone) {
+      svg {
+        width: 44px;
+        height: 44px;
+      }
+    }
+  }
+
+  .rd-notes-title {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 600;
+
+    @media (max-width: $rc-phone) {
+      margin-bottom: 6px;
+      font-size: 17px;
+    }
+  }
+
+  // ----- More from this section ---------------------------------------------
+
+  .rd-related {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @media (max-width: $rc-phone) {
+      gap: 12px;
+    }
+  }
+
+  .rd-more {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+    gap: 20px;
+
+    a {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      padding: 10px;
+      background: #fff;
+      border: 1px solid $text-dark;
+      color: $text-dark;
+      text-decoration: none;
+
+      &:hover {
+        background: $rc-hover-soft;
+        color: $text-dark;
+      }
+    }
+
+    strong {
+      display: block;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    small {
+      display: block;
+      margin-top: 2px;
+      font-size: 13px;
+      color: $rc-muted;
+    }
+
+    // Phone: a row of small cards that scrolls sideways.
+    @media (max-width: $rc-phone) {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      margin: 0 -16px;
+      padding: 0 16px 6px;
+      @include rc-no-scrollbar;
+
+      a {
+        flex: none;
+        width: 150px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 8px;
+      }
+
+      strong {
+        font-size: 14px;
+      }
+
+      small {
+        font-size: 12px;
+      }
+    }
+  }
+
+  .rd-thumb {
+    flex: none;
+    display: block;
+    width: 64px;
+    height: 64px;
+    border: 3px solid $text-dark;
+    overflow: hidden;
+
+    @media (max-width: $rc-phone) {
+      width: auto;
+      height: auto;
+      aspect-ratio: 4 / 3;
+    }
+  }
+
+  .rd-more-text {
+    min-width: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .recipes-page,
+  .recipes-page *,
+  .recipes-page *::before,
+  .recipes-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+// Printing a recipe: just the recipe, both panels, no site chrome.
+@media print {
+  body.single-recipe {
+    background: #fff;
+
+    .banner,
+    #robot-cursor {
+      display: none !important;
+    }
+  }
+
+  .recipes-page {
+    min-height: 0;
+    background: #fff;
+
+    .rd-noprint,
+    .rd-tabs {
+      display: none !important;
+    }
+
+    &.is-enhanced .rd-panel--off {
+      display: block !important;
+    }
+
+    &.is-enhanced .rd-method-panel.rd-panel--off {
+      display: flex !important;
+    }
+
+    &.is-enhanced .rd-panel-title {
+      position: static;
+      width: auto;
+      height: auto;
+      margin: 0;
+      overflow: visible;
+      clip: auto;
+      white-space: normal;
+    }
+
+    .rd-main {
+      max-width: none;
+      padding: 0;
+    }
+
+    .rd-hero--no-photo .rd-frame,
+    .rd-hero--icon .rd-frame {
+      display: none;
+    }
+
+    .rd-step,
+    .rd-ing,
+    .rd-notes {
+      break-inside: avoid;
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+    "key": "group_recipe",
+    "title": "Recipe",
+    "fields": [
+        {
+            "key": "field_recipe_cook_time",
+            "label": "Cooking time",
+            "name": "recipe_cook_time",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional, e.g. 25 min, or \"50 minutes, plus 30 minutes to marinate\". Shown on the recipe card up to the first comma.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": 160,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_recipe_servings",
+            "label": "Serves",
+            "name": "recipe_servings",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional, e.g. 4, or \"4 to 6\", or \"2 as a main, 4 as a side\". The first number is who the ingredient amounts are written for and drives the \"Serves\" control; without one the page shows a ½× – 4× scale instead.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": 160,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_recipe_prep_time",
+            "label": "Prep",
+            "name": "recipe_prep_time",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional, e.g. 10 min",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": 160,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_recipe_total_time",
+            "label": "Total",
+            "name": "recipe_total_time",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional, e.g. 35 min. Replaces the cooking time on the recipe card.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "34",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": 160,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_recipe_level",
+            "label": "Level",
+            "name": "recipe_level",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional, e.g. Easy",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": 40,
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_recipe_icon",
+            "label": "Icon (SVG code)",
+            "name": "recipe_icon",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Paste the icon's SVG code, from <svg to </svg>. It shows on the recipe card and page; a photo (featured image) replaces it.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "rows": 4,
+            "placeholder": "<svg viewBox=\"0 0 20 20\">…</svg>",
+            "new_lines": ""
+        },
+        {
+            "key": "field_recipe_ingredients",
+            "label": "Ingredients",
+            "name": "recipe_ingredients",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "One ingredient per line. Wrap any amount that should change with the servings control in curly braces: <code>{2 1/2} lb short ribs</code>, <code>{1}–{2} tsp salt</code>. Numbers outside braces are left alone (<code>{1} (15 oz) can beans</code>). Start a line with <code>#</code> for a sub-heading: <code># Marinade</code>.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "rows": 14,
+            "placeholder": "{1} lb rigatoni\n{2} tbsp olive oil\n# Sauce\n{1/3} cup tomato paste\nBasil and flaky salt, to serve",
+            "new_lines": ""
+        },
+        {
+            "key": "field_recipe_steps",
+            "label": "Method",
+            "name": "recipe_steps",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "One step per line; steps are numbered automatically. Start a line with <code>#</code> for a sub-heading: <code># Final assembly</code>.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "rows": 14,
+            "placeholder": "Bring a large pot of well-salted water to a boil.\nMeanwhile, warm the olive oil and butter in a wide pan.",
+            "new_lines": ""
+        },
+        {
+            "key": "field_recipe_notes",
+            "label": "Notes",
+            "name": "recipe_notes",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Optional tips, variations and make-ahead notes. One note per line.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "rows": 6,
+            "placeholder": "",
+            "new_lines": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "recipe"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Fields for the Recipe post type. The intro is the excerpt, the photo is the featured image (it replaces the icon), categories and tags are in the sidebar.",
+    "show_in_rest": 0,
+    "modified": 1798426800
+}

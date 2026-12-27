@@ -9,6 +9,7 @@ import { mountPixelRobot } from './modules/cursor-robot';
 import { initVantaHotspots } from './modules/vanta-globe';
 import { mountMiniGlobe } from './modules/mini-globe';
 import { mountSiteMenu } from './modules/site-menu';
+import { mountRecipes } from './modules/recipes';
 
 document.addEventListener('DOMContentLoaded', () => {
   // Hamburger site menu (every page)
@@ -49,6 +50,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (document.querySelector('[data-portfolio-glide]')) {
     mountPortfolioSliders();
   }
+
+  // Recipes archive + single recipe (no-op on other pages)
+  mountRecipes();
 
   // Mini globe for home page
   const miniGlobeHost = document.querySelector('.home-glide-portfolio [data-slide="globe"] .mini-globe');
