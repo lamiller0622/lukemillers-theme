@@ -95,11 +95,22 @@ html.robot-wave #arm-right {
   animation: robot-jump-in .45s cubic-bezier(.22,.61,.36,1) forwards;
 }
 
+/* The host is already placed on the hole by left/top, so the jump only has to
+   keep it centred there while it squashes and shrinks. */
 @keyframes robot-jump-in {
-  0%   { transform: translate(var(--rx), var(--ry)) scale(1)    rotate(0deg);   }
-  30%  { transform: translate(calc(var(--rx) * 0.98), calc(var(--ry) * 0.98)) scale(0.95, 1.05) rotate(-2deg); }
-  60%  { transform: translate(var(--rx), var(--ry)) scale(1.08, 0.92) rotate(2deg); }
-  100% { transform: translate(var(--rx), var(--ry)) scale(0.1) rotate(0deg); opacity: 0; }
+  0%   { transform: translate(-50%, -50%) scale(1)    rotate(0deg);   }
+  30%  { transform: translate(-50%, -50%) scale(0.95, 1.05) rotate(-2deg); }
+  60%  { transform: translate(-50%, -50%) scale(1.08, 0.92) rotate(2deg); }
+  100% { transform: translate(-50%, -50%) scale(0.1) rotate(0deg); opacity: 0; }
+}
+
+/* Down the hole: hidden until the next page takes over (JS removes this if
+   the page is shown again). !important beats the inline opacity set by JS. */
+html.robot-is-gone #robot-cursor {
+  opacity: 0 !important;
+  visibility: hidden;
+  transition: none;
+  animation: none;
 }
 
 #robot-shadow {

@@ -132,6 +132,25 @@ export function initVantaHotspots({
       const robot = window.__robotCtl;
       const prefersReduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+      // True only for a plain click that replaces this page with another one.
+      const leavesPage = (e, link) => {
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return false;
+        if (link.hasAttribute('download')) return false;
+        const target = (link.getAttribute('target') || '').toLowerCase();
+        if (target && target !== '_self') return false;
+        let url;
+        try { url = new URL(link.href, window.location.href); } catch { return false; }
+        if (url.protocol !== 'http:' && url.protocol !== 'https:') return false;
+        const here = window.location.href.split('#')[0];
+        if (url.hash && url.href.split('#')[0] === here) return false;
+        return true;
+      };
+
+      // Robot is back out of the hole (returned to this page): close the hole.
+      document.addEventListener('robot:return', () => {
+        nodes.forEach(n => n.el.classList.remove('jump-target'));
+      });
+
       nodes.forEach(n => {
         const open = () => {
           nodes.forEach(m => {
@@ -153,9 +172,14 @@ export function initVantaHotspots({
           
           // Handle link clicks with robot jump
           if (link && n.el.contains(link)) {
-            e.preventDefault();
             e.stopPropagation();
-            
+
+            // Links that keep this page (new tab, modifier click, download,
+            // mailto:, same-page anchor) are left to the browser: no jump.
+            if (!leavesPage(e, link)) return;
+
+            e.preventDefault();
+
             if (prefersReduce || !robot?.goto || !robot?.jumpInto) {
               window.location.assign(link.href);
               return;
@@ -166,16 +190,11 @@ export function initVantaHotspots({
             const cx = rect.left + rect.width / 2;
             const cy = rect.top + rect.height / 2;
 
-            document.documentElement.style.setProperty('--rx', `${Math.round(cx)}px`);
-            document.documentElement.style.setProperty('--ry', `${Math.round(cy)}px`);
-
+            // The robot stays in the hole after the jump; the cursor module
+            // brings it back (and fires robot:return) if this page is shown again.
             robot.goto(cx, cy, { duration: 600 })
               .then(() => robot.jumpInto(n.el, { duration: 450 }))
-              .then(() => window.location.assign(link.href))
-              .finally(() => {
-                n.el.classList.remove('jump-target');
-                robot.release?.();
-              });
+              .then(() => window.location.assign(link.href));
             return;
           }
 
