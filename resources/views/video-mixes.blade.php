@@ -51,6 +51,11 @@
           <div class="time"><span id="cur">00:00</span> / <span id="dur">—:—</span></div>
         </div>
 
+        <p id="mixStatus" class="mix-status" role="status" hidden>
+          <span id="mixStatusText"></span>
+          <button id="mixRetry" type="button" hidden>Try again</button>
+        </p>
+
         <!-- <a id="downloadLink" href="#" download
            style="display:inline-block;margin-top:1rem;margin-bottom:1rem;text-decoration:none;border:1px solid #0002;padding:10px 12px;border-radius:10px">
           ⤓ Download
@@ -92,6 +97,7 @@
     window.addEventListener('beforeunload', () => { if (vanta && vanta.destroy) vanta.destroy(); });
   })();
 </script>
+@include('partials.mix-loader')
 <script>
 /* =========================
    MIX DATA
@@ -111,11 +117,15 @@ const nextBtn = $('#next');
 const picker  = $('#mixPicker');
 const titleEl = $('#mixTitle');
 const dl      = $('#downloadLink');
+const statusEl   = $('#mixStatus');
+const statusText = $('#mixStatusText');
+const retryBtn   = $('#mixRetry');
 const SCROLL_AFTER_INDEX = 5;
 
 let VIDEO_URL = "";
 let chapters = [];
 let KEY = "";
+let currentMix = null;
 let lastChapterIdx = -1;
 let lastScrolledIdx = -1;
 
@@ -154,13 +164,13 @@ function buildChapterList(){
   chapters.forEach(([start, title])=>{
     const li = document.createElement('li');
     const b  = document.createElement('button'); b.className='jump'; b.textContent=fmt(start);
-    b.addEventListener('click', ()=>{ video.currentTime = start + 0.01; video.play(); highlight(); });
+    b.addEventListener('click', ()=>{ loader.seek(start + 0.01, true); highlight(); });
     const span = document.createElement('span'); span.className='title'; span.textContent=title;
     li.appendChild(b); li.appendChild(span); ul.appendChild(li);
   });
 }
 function highlight(){
-  const idx = chapterIndexAt(video.currentTime);
+  const idx = chapterIndexAt(loader.position());
   [...ul.children].forEach((li,i)=>li.classList.toggle('active', i===idx));
   scrollActiveIntoView(idx);
 }
@@ -196,7 +206,7 @@ function updateMediaSessionForChapter(idx){
   }catch(_){}
 }
 function maybeUpdateChapterMetadata(){
-  const idx = chapterIndexAt(video.currentTime);
+  const idx = chapterIndexAt(loader.position());
   if (idx !== lastChapterIdx){ lastChapterIdx = idx; updateMediaSessionForChapter(idx); }
 }
 
@@ -204,78 +214,81 @@ function bindRemoteControls(){
   if (!('mediaSession' in navigator)) return;
   navigator.mediaSession.setActionHandler('previoustrack', () => prevBtn.onclick());
   navigator.mediaSession.setActionHandler('nexttrack',     () => nextBtn.onclick());
-  navigator.mediaSession.setActionHandler('seekto',        d => { video.currentTime = d.seekTime || video.currentTime; });
+  navigator.mediaSession.setActionHandler('seekto',        d => { loader.seek(d.seekTime || loader.position()); });
 }
 
 /* =========================
    Prev/Next
    ========================= */
 prevBtn.onclick = () => {
-  const idx = chapterIndexAt(video.currentTime);
+  const idx = chapterIndexAt(loader.position());
   const target = Math.max(0, idx - 1);
-  video.currentTime = chapters[target][0] + 0.01;
-  video.play();
+  loader.seek(chapters[target][0] + 0.01, true);
   highlight();
 };
 nextBtn.onclick = () => {
-  const idx = chapterIndexAt(video.currentTime);
+  const idx = chapterIndexAt(loader.position());
   const target = Math.min(chapters.length - 1, idx + 1);
-  video.currentTime = chapters[target][0] + 0.01;
-  video.play();
+  loader.seek(chapters[target][0] + 0.01, true);
   highlight();
 };
 
 /* =========================
    Load / switch mix
    ========================= */
-async function loadMix(slug, opts={autoplay:false, keepTime:false}){
+// Loading, resuming at the saved position and recovering from stalled or
+// failed loads all live in the shared loader (partials/mix-loader.blade.php).
+const loader = createMixLoader(video, {
+  onReady(){
+    if (currentMix) seedBaseMetadata(currentMix);
+    bindRemoteControls();
+
+    dur.textContent = fmt(video.duration || 0);
+    cur.textContent = fmt(loader.position());
+
+    lastChapterIdx = -1;
+    maybeUpdateChapterMetadata();
+    highlight();
+  },
+  onStatus(state){
+    if (!statusEl) return;
+    statusEl.hidden = state === 'ok';
+    statusText.textContent = state === 'failed' ? "Couldn't load this mix." : state === 'retrying' ? 'Reconnecting…' : '';
+    retryBtn.hidden = state !== 'failed';
+  }
+});
+if (retryBtn) retryBtn.addEventListener('click', () => loader.retry());
+
+function loadMix(slug, opts={autoplay:false}){
   const mix = MIXES.find(m=>m.slug===slug) || MIXES[0];
+  currentMix = mix;
 
   setQS('mix', mix.slug);
   if (picker) picker.value = mix.slug;
   if (titleEl) titleEl.textContent = mix.title;
-  if (dl) dl.href = mix.videoUrl;
 
   VIDEO_URL = mix.videoUrl;
   chapters  = mix.chapters.slice();
   KEY = "vmix_progress_" + VIDEO_URL;
   lastChapterIdx = -1;
   lastScrolledIdx = -1;
+  dur.textContent = '—:—';
 
-  video.src = VIDEO_URL;
+  // Set the source; the loader resumes where this mix was left off
+  loader.load({ url: VIDEO_URL, v: mix.v, storageKey: KEY, autoplay: !!opts.autoplay });
+  if (dl) dl.href = loader.versioned(mix.videoUrl);
 
   buildChapterList();
-
-  await new Promise(r => {
-    if (video.readyState >= 1) r();
-    else video.addEventListener('loadedmetadata', r, { once:true });
-  });
-
-  seedBaseMetadata(mix);
-  bindRemoteControls();
-
-  dur.textContent = fmt(video.duration || 0);
-  const saved = Number(localStorage.getItem(KEY) || 0);
-  if (!opts.keepTime && saved > 0 && saved < (video.duration || 1e9)) {
-    video.currentTime = saved;
-  }
-
-  maybeUpdateChapterMetadata();
-
-  if (opts.autoplay) {
-    video.play().catch(()=>{});
-  }
+  highlight();
+  cur.textContent = fmt(loader.position());
 }
 
 /* =========================
    Time listeners
    ========================= */
 video.addEventListener('timeupdate', () => {
-  cur.textContent = fmt(video.currentTime || 0);
+  cur.textContent = fmt(loader.position());
   highlight();
-  if (Math.floor(video.currentTime) % 2 === 0) {
-    localStorage.setItem(KEY, String(Math.floor(video.currentTime)));
-  }
   maybeUpdateChapterMetadata();
 });
 video.addEventListener('ratechange', () => {
@@ -302,7 +315,7 @@ video.addEventListener('ratechange', () => {
   const qsSlug = qs('mix');
   const initial = MIXES.find(m=>m.slug===qsSlug) || MIXES[0];
   if (picker) picker.value = initial.slug;
-  loadMix(initial.slug, {keepTime:true});
+  loadMix(initial.slug);
 })();
 </script>
 @endpush

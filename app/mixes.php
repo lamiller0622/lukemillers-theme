@@ -92,6 +92,127 @@ function mix_file_url(string $file): string
 }
 
 /**
+ * Cache-busting version for a mix file: its modification time. The players add
+ * it to the URL (?v=...), so a file replaced in place (chapters re-embedded)
+ * is never stitched together with byte ranges cached from the old one.
+ */
+function mix_file_version(string $file): string
+{
+    $mtime = @filemtime(mix_file_path($file));
+
+    return $mtime ? (string) $mtime : '';
+}
+
+/**
+ * Whether an MP4-family file has its index (moov atom) before the media data.
+ * Without that, a browser has to make extra requests to the end of the file
+ * before it can start playing. Null when it can't be told (not MP4, unreadable).
+ */
+function mix_is_faststart(string $path): ?bool
+{
+    $ext = strtolower(pathinfo($path, PATHINFO_EXTENSION));
+    if (! in_array($ext, MIX_MP4_FAMILY, true) || ! is_readable($path)) {
+        return null;
+    }
+    $fh = @fopen($path, 'rb');
+    if (! $fh) {
+        return null;
+    }
+
+    $result = null;
+    $offset = 0;
+    for ($i = 0; $i < 32; $i++) {
+        if (fseek($fh, $offset) !== 0) {
+            break;
+        }
+        $head = fread($fh, 16);
+        if ($head === false || strlen($head) < 8) {
+            break;
+        }
+        $size = unpack('N', substr($head, 0, 4))[1];
+        $type = substr($head, 4, 4);
+        if ($type === 'moov') {
+            $result = true;
+            break;
+        }
+        if ($type === 'mdat') {
+            $result = false;
+            break;
+        }
+        if ($size === 1 && strlen($head) === 16) {
+            $size = unpack('J', substr($head, 8, 8))[1]; // 64-bit atom size
+        }
+        if ($size < 8) {
+            break;
+        }
+        $offset += $size;
+    }
+    fclose($fh);
+
+    return $result;
+}
+
+/**
+ * Apache rules for the mixes folder: the right Content-Type (many hosts send
+ * .m4a as audio/mpeg, i.e. MP3, which sends strict players down the wrong
+ * path) and explicit caching. File URLs carry ?v=<mtime>, so a long lifetime is safe.
+ */
+const MIX_HTACCESS_VERSION = '1';
+
+function mix_htaccess_rules(): array
+{
+    return [
+        '# v' . MIX_HTACCESS_VERSION . ' — written by the theme (app/mixes.php); edits inside these markers are overwritten.',
+        '<IfModule mod_mime.c>',
+        '  AddType audio/mp4 .m4a',
+        '  AddType video/mp4 .mp4 .m4v',
+        '  AddType video/quicktime .mov',
+        '  AddType video/webm .webm',
+        '</IfModule>',
+        '<IfModule mod_headers.c>',
+        '  <FilesMatch "\.(?i:' . implode('|', MIX_EXTENSIONS) . ')$">',
+        '    Header set Cache-Control "public, max-age=31536000"',
+        '  </FilesMatch>',
+        '</IfModule>',
+    ];
+}
+
+function mix_htaccess_path(): string
+{
+    return mixes_dir() . '/.htaccess';
+}
+
+/**
+ * True when the folder's .htaccess holds the current rules.
+ */
+function mix_htaccess_current(): bool
+{
+    $file = mix_htaccess_path();
+
+    return is_file($file)
+        && str_contains((string) @file_get_contents($file), implode("\n", mix_htaccess_rules()));
+}
+
+/**
+ * Write (or update) the rules, leaving anything outside the markers alone.
+ */
+function mix_ensure_htaccess(): bool
+{
+    if (mix_htaccess_current()) {
+        return true;
+    }
+    $dir = mixes_dir();
+    if (! is_dir($dir) || ! is_writable($dir)) {
+        return false;
+    }
+    if (! function_exists('insert_with_markers')) {
+        require_once ABSPATH . 'wp-admin/includes/misc.php';
+    }
+
+    return (bool) insert_with_markers(mix_htaccess_path(), 'lm-mixes', mix_htaccess_rules());
+}
+
+/**
  * 'video' or 'audio', from the file extension.
  */
 function mix_kind_for_file(string $file): string
@@ -189,6 +310,11 @@ add_action('init', function () {
     // the Tools page explains how to create it over FTP.
     if (is_admin() && ! is_dir(mixes_dir())) {
         @wp_mkdir_p(mixes_dir());
+    }
+
+    // Keep the folder's Content-Type / caching rules in place (cheap: one small read).
+    if (is_admin() && ! wp_doing_ajax()) {
+        mix_ensure_htaccess();
     }
 });
 
@@ -311,6 +437,7 @@ function mix_data(\WP_Post|int $post): array
         'file' => $file,
         'kind' => $file !== '' ? mix_kind_for_file($file) : 'audio',
         'url' => $file !== '' ? mix_file_url($file) : '',
+        'v' => $file !== '' ? mix_file_version($file) : '',
         'artwork' => get_the_post_thumbnail_url($post, 'full') ?: '',
         'chapters' => mix_player_chapters((string) get_post_meta($post->ID, 'mix_labels', true)),
     ];
@@ -822,6 +949,14 @@ function mix_render_status_box(\WP_Post $post): void
     }
     echo '</p>';
 
+    if ($exists && ($fast = mix_is_faststart($path)) !== null) {
+        echo '<p><strong>Fast start</strong><br>';
+        echo $fast
+            ? '<span class="ok">Yes</span> <span class="description">(index at the start of the file)</span>'
+            : '<span class="bad">No</span> — the index sits at the end of the file, so players need extra requests before they can start. Embedding the chapters again fixes it.';
+        echo '</p>';
+    }
+
     echo '<p><strong>Chapters parsed</strong><br>' . count($labels);
     if ($labels) {
         $last = end($labels);
@@ -1062,6 +1197,7 @@ function mix_render_tools_page(): void
             <tr><th style="width:240px">Mixes folder</th><td><code><?php echo esc_html($dir); ?></code><br><a href="<?php echo esc_url(mixes_url()); ?>/" target="_blank" rel="noopener"><?php echo esc_html(mixes_url()); ?>/</a></td></tr>
             <tr><th>Folder exists</th><td><?php echo is_dir($dir) ? $yes : $no . ' — create <code>' . esc_html(str_replace(ABSPATH, '', $dir)) . '</code> via FTP.'; ?></td></tr>
             <tr><th>Folder writable by PHP</th><td><?php echo is_dir($dir) && is_writable($dir) ? $yes : $no . ' (needed for server-side embedding)'; ?></td></tr>
+            <tr><th>Content-Type / caching rules</th><td><?php echo mix_ensure_htaccess() ? $yes . ' — <code>.htaccess</code> in the mixes folder' : $no . ' — the folder is not writable, so <code>.htaccess</code> could not be written. Files may be served with the wrong type (<code>.m4a</code> as <code>audio/mpeg</code>) and no cache lifetime.'; ?></td></tr>
             <tr><th>PHP exec() available</th><td><?php echo mix_exec_available() ? $yes : $no; ?></td></tr>
             <tr><th>ffmpeg binary</th><td><?php echo mix_ffmpeg_path() ? '<code>' . esc_html(mix_ffmpeg_path()) . '</code>' : $no . ' — define <code>MIXES_FFMPEG</code> in wp-config.php if it lives somewhere unusual.'; ?></td></tr>
             <tr><th>Server-side embedding</th><td><?php echo mix_can_embed() ? $yes : $no; ?></td></tr>
@@ -1090,7 +1226,7 @@ function mix_render_tools_page(): void
             <p>No media files found. Upload <code>.m4a</code> / <code>.mp4</code> files to the folder above.</p>
         <?php else: ?>
         <table class="widefat striped" style="max-width:900px">
-            <thead><tr><th>File</th><th>Kind</th><th>Size</th><th>Modified</th><th>Used by</th></tr></thead>
+            <thead><tr><th>File</th><th>Kind</th><th>Size</th><th>Modified</th><th>Fast start</th><th>Used by</th></tr></thead>
             <tbody>
             <?php foreach ($files as $f): $p = "$dir/$f"; ?>
                 <tr>
@@ -1098,6 +1234,7 @@ function mix_render_tools_page(): void
                     <td><?php echo esc_html(mix_kind_for_file($f)); ?></td>
                     <td><?php echo esc_html(size_format(filesize($p))); ?></td>
                     <td><?php echo esc_html(wp_date('M j, Y g:i a', filemtime($p))); ?></td>
+                    <td><?php $fast = mix_is_faststart($p); echo $fast === null ? '—' : ($fast ? $yes : $no . ' <span class="description">(re-embed)</span>'); ?></td>
                     <td><?php
                         if (empty($in_use[$f])) {
                             echo '<span class="description">— not used yet</span>';

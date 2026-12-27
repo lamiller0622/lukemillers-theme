@@ -59,6 +59,30 @@ video {
   color: var(--muted); 
   margin-left:auto; 
 }
+// Shown by the loader while it reconnects, or when a mix can't be loaded.
+.mix-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+
+  &[hidden] {
+    display: none;
+  }
+
+  button {
+    margin: 0;
+    padding: 4px 10px;
+    background: transparent;
+    color: inherit;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+  }
+}
 .chapters { 
   list-style:none; 
   padding:0; 
@@ -341,6 +365,11 @@ video {
       font-weight: 500;
       color: $text-dark;
     }
+  }
+
+  .mix-status {
+    margin: 0;
+    color: $label;
   }
 
   .chapters {
