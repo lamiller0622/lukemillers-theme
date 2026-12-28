@@ -1,7 +1,8 @@
 {{--
   Single recipe. On desktop the ingredients and method sit side by side; on
   phones they become two tabs (resources/js/modules/recipes.js). Ingredient
-  amounts in .rd-qty are rescaled by the servings control.
+  amounts in .rd-qty are rescaled by the servings control. The Photos section
+  links each picture to its full image; the script opens them in a viewer.
 --}}
 @extends('layouts.app')
 
@@ -178,6 +179,29 @@
             @endif
           </div>
         @endif
+      </section>
+    @endif
+
+    @if ($recipe['photos'])
+      <section class="rd-photos rd-noprint" data-recipe-photos>
+        <div class="rd-photos-head">
+          <h2 class="rd-h2">Photos</h2>
+          <span class="rd-photos-count">{{ count($recipe['photos']) }} {{ count($recipe['photos']) === 1 ? 'photo' : 'photos' }}</span>
+        </div>
+        <ul class="rd-photo-grid">
+          @foreach ($recipe['photos'] as $photo)
+            <li>
+              <a href="{{ $photo['url'] }}" data-photo data-srcset="{{ $photo['srcset'] }}" data-width="{{ $photo['width'] }}" data-height="{{ $photo['height'] }}">
+                {!! wp_get_attachment_image($photo['id'], 'medium_large', false, [
+                  'class' => 'rd-img',
+                  'alt' => $photo['alt'],
+                  'loading' => 'lazy',
+                  'sizes' => '(max-width: 767px) 150px, 220px',
+                ]) !!}
+              </a>
+            </li>
+          @endforeach
+        </ul>
       </section>
     @endif
 

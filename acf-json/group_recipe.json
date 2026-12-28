@@ -190,6 +190,34 @@
             "rows": 6,
             "placeholder": "",
             "new_lines": ""
+        },
+        {
+            "key": "field_recipe_photos",
+            "label": "Photos",
+            "name": "recipe_photos",
+            "aria-label": "",
+            "type": "gallery",
+            "instructions": "More photos of the dish. They show in a Photos section on the recipe page, in this order. The main photo is still the featured image.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "id",
+            "library": "all",
+            "min": "",
+            "max": "",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "jpg, jpeg, png, webp, gif",
+            "insert": "append",
+            "preview_size": "medium"
         }
     ],
     "location": [
@@ -208,7 +236,7 @@
     "instruction_placement": "label",
     "hide_on_screen": "",
     "active": true,
-    "description": "Fields for the Recipe post type. The intro is the excerpt, the photo is the featured image (it replaces the icon), categories and tags are in the sidebar.",
+    "description": "Fields for the Recipe post type. The intro is the excerpt, the main photo is the featured image (it replaces the icon), more photos go in Photos, categories and tags are in the sidebar.",
     "show_in_rest": 0,
-    "modified": 1798426800
+    "modified": 1798478998
 }

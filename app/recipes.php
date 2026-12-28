@@ -55,6 +55,9 @@ const RECIPE_META = [
     'icon' => 'recipe_icon',
 ];
 
+/** The Photos gallery: attachment ids, in the order set in the editor. */
+const RECIPE_PHOTOS_META = 'recipe_photos';
+
 /** Sanity limit for one icon's SVG code. */
 const RECIPE_SVG_MAX_BYTES = 100 * KB_IN_BYTES;
 
@@ -657,6 +660,37 @@ function recipes_archive_data(array $posts): array
 }
 
 /**
+ * The recipe's extra photos (the Photos gallery field), in the editor's order.
+ * The link opens the full image; the viewer on the page uses the same sizes.
+ *
+ * @return array<int, array{id: int, url: string, srcset: string, width: int, height: int, alt: string}>
+ */
+function recipe_photos(int $post_id, string $title = ''): array
+{
+    $ids = array_unique(array_filter(array_map('intval', (array) get_post_meta($post_id, RECIPE_PHOTOS_META, true))));
+    $photos = [];
+
+    foreach ($ids as $id) {
+        $full = wp_attachment_is_image($id) ? wp_get_attachment_image_src($id, 'full') : false;
+        if (! $full) {
+            continue;
+        }
+
+        $alt = recipe_text(get_post_meta($id, '_wp_attachment_image_alt', true));
+        $photos[] = [
+            'id' => $id,
+            'url' => $full[0],
+            'srcset' => (string) wp_get_attachment_image_srcset($id, 'full'),
+            'width' => (int) $full[1],
+            'height' => (int) $full[2],
+            'alt' => $alt !== '' ? $alt : trim($title . ' photo ' . (count($photos) + 1)),
+        ];
+    }
+
+    return $photos;
+}
+
+/**
  * Everything the single view prints.
  */
 function recipe_data(\WP_Post|int $post): array
@@ -708,6 +742,7 @@ function recipe_data(\WP_Post|int $post): array
         'tone' => recipe_tone($id),
         'has_photo' => has_post_thumbnail($id),
         'icon' => recipe_icon($id),
+        'photos' => recipe_photos($id, recipe_text(get_the_title($post))),
         'related' => recipe_related($id, $section),
     ];
 }

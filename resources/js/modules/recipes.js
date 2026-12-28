@@ -235,10 +235,103 @@ function mountTabs(root) {
   }
 }
 
+// Photos: without this each thumbnail is a plain link to its full image. Here
+// they open in a viewer over the page instead (arrows, swipe, Escape).
+function mountPhotos(root) {
+  const links = [...root.querySelectorAll('[data-recipe-photos] [data-photo]')];
+  if (!links.length) return;
+
+  const icon = (d) => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${d}"/></svg>`;
+  const viewer = document.createElement('div');
+  viewer.className = 'rd-viewer rd-noprint';
+  viewer.hidden = true;
+  viewer.setAttribute('role', 'dialog');
+  viewer.setAttribute('aria-modal', 'true');
+  viewer.setAttribute('aria-label', 'Photos');
+  viewer.innerHTML = `
+    <button type="button" class="rd-viewer-btn rd-viewer-close" aria-label="Close photos">${icon('M6 6l12 12M18 6L6 18')}</button>
+    <button type="button" class="rd-viewer-btn rd-viewer-prev" aria-label="Previous photo">${icon('M15 18l-6-6 6-6')}</button>
+    <img class="rd-viewer-img" alt="" sizes="100vw">
+    <button type="button" class="rd-viewer-btn rd-viewer-next" aria-label="Next photo">${icon('M9 18l6-6-6-6')}</button>
+    <p class="rd-viewer-count" aria-live="polite"></p>`;
+  root.appendChild(viewer);
+
+  const img = viewer.querySelector('img');
+  const count = viewer.querySelector('.rd-viewer-count');
+  const closeBtn = viewer.querySelector('.rd-viewer-close');
+  const prev = viewer.querySelector('.rd-viewer-prev');
+  const next = viewer.querySelector('.rd-viewer-next');
+  const many = links.length > 1;
+  prev.hidden = next.hidden = !many;
+
+  let at = 0;
+  let opener = null;
+
+  function show(i) {
+    at = (i + links.length) % links.length;
+    const link = links[at];
+    // Clear the old picture first so it never shows under the new one's size.
+    img.removeAttribute('srcset');
+    img.removeAttribute('src');
+    img.width = Number(link.dataset.width) || 0;
+    img.height = Number(link.dataset.height) || 0;
+    img.alt = link.querySelector('img')?.alt || '';
+    if (link.dataset.srcset) img.srcset = link.dataset.srcset;
+    img.src = link.href;
+    count.textContent = many ? `${at + 1} / ${links.length}` : '';
+  }
+
+  function close() {
+    if (viewer.hidden) return;
+    viewer.hidden = true;
+    document.documentElement.style.overflow = '';
+    if (opener) opener.focus({ preventScroll: true });
+  }
+
+  links.forEach((link, i) => link.addEventListener('click', (e) => {
+    // Leave "open in a new tab" clicks to the browser.
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    opener = link;
+    show(i);
+    viewer.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    closeBtn.focus();
+  }));
+
+  closeBtn.addEventListener('click', close);
+  prev.addEventListener('click', () => show(at - 1));
+  next.addEventListener('click', () => show(at + 1));
+  viewer.addEventListener('click', (e) => { if (e.target === viewer) close(); });
+
+  viewer.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') close();
+    else if (many && e.key === 'ArrowLeft') show(at - 1);
+    else if (many && e.key === 'ArrowRight') show(at + 1);
+    else if (e.key === 'Tab') {
+      // Keep the keyboard inside the viewer while it is open.
+      const stops = [closeBtn, prev, next].filter((b) => !b.hidden);
+      const here = stops.indexOf(document.activeElement);
+      e.preventDefault();
+      stops[(here + (e.shiftKey ? -1 : 1) + stops.length) % stops.length].focus();
+    }
+  });
+
+  let startX = null;
+  viewer.addEventListener('touchstart', (e) => { startX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  viewer.addEventListener('touchend', (e) => {
+    if (startX === null || !many) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    startX = null;
+    if (Math.abs(dx) > 40) show(at + (dx < 0 ? 1 : -1));
+  });
+}
+
 function mountRecipe(root) {
   mountScale(root);
   mountChecklist(root);
   mountTabs(root);
+  mountPhotos(root);
 
   const print = root.querySelector('[data-recipe-print]');
   if (print) print.addEventListener('click', () => window.print());
