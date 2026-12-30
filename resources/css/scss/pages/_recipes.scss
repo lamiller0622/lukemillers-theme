@@ -256,7 +256,7 @@ body.single-recipe {
     align-items: start;
 
     // Phone: the home button shares the top row with the fixed menu button,
-    // then the title sits beside the robot, then search and chips full width.
+    // then the title sits beside the robot, then search and the tag dropdown full width.
     @media (max-width: $rc-phone) {
       grid-template-areas:
         "home   home"
@@ -307,12 +307,57 @@ body.single-recipe {
     flex-wrap: wrap;
     gap: 8px;
 
+    // Phones use the dropdown below instead.
     @media (max-width: $rc-phone) {
-      flex-wrap: nowrap;
-      overflow-x: auto;
-      margin: 0 -16px;
-      padding: 2px 16px 6px;
-      @include rc-no-scrollbar;
+      display: none;
+    }
+  }
+
+  // The same tags as a dropdown, in the chips' place on phones.
+  .rc-tagselect {
+    grid-area: chips;
+    position: relative;
+    display: none;
+
+    @media (max-width: $rc-phone) {
+      display: block;
+    }
+
+    // Chevron
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      right: 16px;
+      width: 8px;
+      height: 8px;
+      margin-top: -7px;
+      border-right: 2px solid $text-dark;
+      border-bottom: 2px solid $text-dark;
+      transform: rotate(45deg);
+      pointer-events: none;
+    }
+  }
+
+  .rc-select {
+    display: block;
+    width: 100%;
+    height: 44px;
+    padding: 0 40px 0 12px;
+    border: 1px solid $text-dark;
+    border-radius: 0;
+    background: #fff;
+    color: $text-dark;
+    font: inherit;
+    font-size: 16px; // below 16px iOS zooms the page when the control is focused
+    text-overflow: ellipsis;
+    appearance: none;
+    cursor: pointer;
+
+    &:focus,
+    &:focus-visible {
+      outline: 2px solid $primary;
+      outline-offset: 1px;
     }
   }
 
@@ -567,6 +612,15 @@ body.single-recipe {
       height: 44px;
       transform: translateY(-50%);
     }
+  }
+
+  // Favorites belong to the Home Screen app; the rules that show them are in
+  // the html.is-standalone block at the end of this file.
+  .rc-fav,
+  .rd-fav,
+  .rc-favs,
+  .rc-group-title {
+    display: none;
   }
 
   .rc-empty {
@@ -1535,6 +1589,165 @@ body.single-recipe {
 
   .rd-more-text {
     min-width: 0;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Home Screen app. Recipe pages opened from a phone's Home Screen get
+// html.is-standalone (set in the <head>; see "Home Screen app" in
+// app/recipes.php). The app is only the recipes, so the ways out to the rest
+// of the site (Return Home, the site menu) are not shown there.
+// ---------------------------------------------------------------------------
+
+html.is-standalone {
+  body.post-type-archive-recipe .banner,
+  body.single-recipe .banner {
+    display: none;
+  }
+
+  .recipes-page {
+    .rc-home {
+      display: none;
+    }
+
+    // The same header without the Return Home row.
+    .rc-head {
+      grid-template-areas:
+        "title  bot"
+        "chips  bot"
+        "search bot"
+        "count  bot";
+
+      @media (max-width: $rc-phone) {
+        grid-template-areas:
+          "title  bot"
+          "count  bot"
+          "search search"
+          "chips  chips";
+        grid-template-rows: 1fr auto auto auto;
+      }
+    }
+
+    // ----- Favorites: kept on this device (see recipes.js) ---------------------
+
+    .rc-favs:not([hidden]) {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .rc-group-title:not([hidden]) {
+      display: block;
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.2;
+
+      @media (max-width: $rc-phone) {
+        font-size: 18px;
+      }
+    }
+
+    // "More recipes" sits closer to its own list than to the group above it.
+    .rc-rest-title:not([hidden]) {
+      margin-bottom: -16px;
+
+      @media (max-width: $rc-phone) {
+        margin-bottom: -4px;
+      }
+    }
+
+    .rc-fav,
+    .rd-fav {
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      border: 1px solid $text-dark;
+      border-radius: 0;
+      color: $text-dark;
+      font: inherit;
+      cursor: pointer;
+
+      svg {
+        flex: none;
+      }
+
+      &[aria-pressed="true"] svg {
+        fill: $secondary;
+        stroke: $secondary;
+      }
+    }
+
+    // On a card: over the photo's top-left corner (the pin badge has the right)...
+    .rc-fav {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      display: inline-flex;
+      width: 40px;
+      height: 40px;
+      padding: 0;
+
+      // ...and on phones at the right edge, under the pin badge when there is one.
+      @media (max-width: $rc-phone) {
+        top: 50%;
+        right: 10px;
+        left: auto;
+        width: 44px;
+        height: 44px;
+        transform: translateY(-50%);
+      }
+    }
+
+    @media (max-width: $rc-phone) {
+      .rc-card {
+        padding-right: 64px; // room for the heart
+      }
+
+      .rc-item--pinned {
+        .rc-pin {
+          top: 8px;
+          right: 14px;
+          width: 36px;
+          height: 36px;
+          transform: none;
+        }
+
+        .rc-fav {
+          top: auto;
+          bottom: 8px;
+          transform: none;
+        }
+      }
+    }
+
+    // On a recipe: next to the page actions (alone at the right on phones).
+    .rd-fav {
+      display: inline-flex;
+      gap: 8px;
+      height: 40px;
+      margin-left: auto;
+      padding: 0 14px;
+      font-size: 15px;
+
+      @media (max-width: $rc-phone) {
+        height: 36px;
+        padding: 0 10px;
+        font-size: 13px;
+      }
+    }
+
+    // No menu button in the corner to make room for.
+    .rd-top,
+    &.is-enhanced .rd-tabs.is-stuck {
+      padding-right: 0;
+    }
+
+    &.is-enhanced .rd-tabs.is-stuck {
+      @media (max-width: $rc-phone) {
+        padding-right: 16px;
+      }
+    }
   }
 }
 

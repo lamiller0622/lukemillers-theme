@@ -842,3 +842,92 @@ add_action('admin_head', function () {
         . '.recipe-admin-icon svg{display:block;width:100%;height:100%}'
         . '.recipe-admin-icon--preview{display:block;width:80px;height:80px;margin:10px 0 0;padding:8px;background:#f3f0ea;border:1px solid #c3c4c7}</style>';
 });
+
+/* -------------------------------------------------------------------------
+ | Home Screen app
+ |
+ | The recipe pages can be added to a phone's Home Screen and then open as
+ | their own app (no browser bars), starting on the Recipes page. The app is
+ | still this website, so new recipes appear without reinstalling anything.
+ |
+ | - Icon: resources/static/recipes-app/icon-*.png (the chef robot on $light).
+ | - Opened that way, <html> gets the class "is-standalone"; _recipes.scss uses
+ |   it to drop the links out to the rest of the site. Scripts can test the
+ |   same class. The server cannot tell the two apart, so there is no PHP check.
+ | ---------------------------------------------------------------------- */
+
+const RECIPE_APP_NAME = 'Recipes';
+const RECIPE_APP_COLOR = '#e3d9cf'; // $light in globals/_variables.scss
+
+function recipe_is_recipe_page(): bool
+{
+    return is_post_type_archive(RECIPE_POST_TYPE) || is_singular(RECIPE_POST_TYPE);
+}
+
+function recipe_app_icon_url(int $size): string
+{
+    return get_theme_file_uri('public/build/recipes-app/icon-' . $size . '.png');
+}
+
+/**
+ * The web app manifest. Built here rather than kept as a file because the
+ * Recipes URL differs between local (/index.php/recipes/) and production.
+ */
+function recipe_app_manifest(): array
+{
+    $start = recipe_archive_url();
+
+    return [
+        'id' => $start,
+        'name' => RECIPE_APP_NAME,
+        'short_name' => RECIPE_APP_NAME,
+        'start_url' => $start,
+        'scope' => $start, // the archive and every recipe under it
+        'display' => 'standalone',
+        'background_color' => RECIPE_APP_COLOR,
+        'theme_color' => RECIPE_APP_COLOR,
+        'icons' => [
+            ['src' => recipe_app_icon_url(192), 'sizes' => '192x192', 'type' => 'image/png'],
+            ['src' => recipe_app_icon_url(512), 'sizes' => '512x512', 'type' => 'image/png'],
+        ],
+    ];
+}
+
+add_action('rest_api_init', function () {
+    register_rest_route('luke/v1', '/recipes-app-manifest', [
+        'methods' => 'GET',
+        'permission_callback' => '__return_true',
+        'callback' => function () {
+            $response = new \WP_REST_Response(recipe_app_manifest());
+            $response->header('Content-Type', 'application/manifest+json; charset=utf-8');
+
+            return $response;
+        },
+    ]);
+});
+
+add_action('wp_head', function () {
+    if (! recipe_is_recipe_page()) {
+        return;
+    }
+
+    printf('<link rel="manifest" href="%s">' . "\n", esc_url(rest_url('luke/v1/recipes-app-manifest')));
+    echo '<meta name="mobile-web-app-capable" content="yes">' . "\n";
+    echo '<meta name="apple-mobile-web-app-capable" content="yes">' . "\n";
+    printf('<meta name="apple-mobile-web-app-title" content="%s">' . "\n", esc_attr(RECIPE_APP_NAME));
+    echo '<meta name="apple-mobile-web-app-status-bar-style" content="default">' . "\n";
+    printf('<meta name="theme-color" content="%s">' . "\n", esc_attr(RECIPE_APP_COLOR));
+    printf('<link rel="apple-touch-icon" sizes="180x180" href="%s">' . "\n", esc_url(recipe_app_icon_url(180)));
+
+    // In the head so the class is there before anything is drawn.
+    echo "<script>(function(){try{if(window.navigator.standalone===true||window.matchMedia('(display-mode: standalone)').matches){document.documentElement.classList.add('is-standalone')}}catch(e){}})();</script>\n";
+}, 5);
+
+// The site icon would otherwise offer a second Home Screen icon on recipe pages.
+add_filter('site_icon_meta_tags', function ($tags) {
+    if (! recipe_is_recipe_page()) {
+        return $tags;
+    }
+
+    return array_values(array_filter((array) $tags, fn ($tag) => ! str_contains((string) $tag, 'apple-touch-icon')));
+});

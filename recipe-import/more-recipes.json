@@ -1,0 +1,723 @@
+{
+  "recipes": [
+    {
+      "title": "Bunny’s Oat Flour Chocolate Chip Cookies",
+      "intro": "GF and dairy-free chocolate chip cookies",
+      "category": "Desserts",
+      "tags": [
+        "Desserts",
+        "Bunny"
+      ],
+      "cook_time": "10 to 12 minutes, plus 30 to 45 minutes to chill the dough and 10 minutes to cool",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 1.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Chocolate Chip Cookies\" width=\"400\" height=\"400\"><rect x=\"5\" y=\"6\" width=\"6\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"4\" y=\"7\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"5\" y=\"7\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"6\" y=\"7\" width=\"4\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"10\" y=\"7\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"3\" y=\"8\" width=\"5\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"8\" y=\"8\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"9\" y=\"8\" width=\"4\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"4\" y=\"9\" width=\"8\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"4\" y=\"10\" width=\"3\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"7\" y=\"10\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"8\" y=\"10\" width=\"3\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"14\" y=\"10\" width=\"4\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"4\" y=\"11\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"5\" y=\"11\" width=\"3\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"8\" y=\"11\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"9\" y=\"11\" width=\"3\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"12\" y=\"11\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"13\" y=\"11\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"14\" y=\"11\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"15\" y=\"11\" width=\"2\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"17\" y=\"11\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"18\" y=\"11\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"3\" y=\"12\" width=\"16\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"16\" width=\"16\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{1 1/2} cups Bob’s Red Mill Oat Flour",
+        "{1/2} cup vegan butter, softened",
+        "{1/2} cup brown sugar",
+        "{1/4} cup granulated sugar",
+        "{1} egg",
+        "{1} teaspoon vanilla extract",
+        "{1/2} teaspoon baking soda",
+        "{1/4} teaspoon salt",
+        "{3/4} cup semisweet chocolate chips"
+      ],
+      "steps": [
+        "Cream together the softened butter, brown sugar and granulated sugar until smooth and fluffy.",
+        "Add the egg and vanilla extract and mix until well combined.",
+        "In a separate bowl, whisk together the oat flour, baking soda and salt.",
+        "Gradually incorporate the dry ingredients into the wet ingredients, mixing until just combined.",
+        "Fold in the chocolate chips.",
+        "Cover and refrigerate the dough for 30–45 minutes.",
+        "Preheat the oven to 350°F and line a baking sheet with parchment paper.",
+        "Scoop the dough into balls and arrange them on the baking sheet, leaving space for spreading.",
+        "Bake for 10–12 minutes, until the edges are lightly golden and the centers are still soft.",
+        "Allow the cookies to cool on the baking sheet for 10 minutes before transferring them to a plate."
+      ],
+      "notes": [
+        "Avoid overbaking to keep the centers moist and gooey.",
+        "If using salted butter, omit the additional salt."
+      ]
+    },
+    {
+      "title": "Lasagna",
+      "intro": "Luke’s Christmas lasagna, the best lasagna ever",
+      "category": "Pasta",
+      "tags": [
+        "Pasta",
+        "Pork",
+        "Italian",
+        "Holiday",
+        "Slow-Cooked"
+      ],
+      "cook_time": "3½ to 4 hours, including 1½ hours to simmer the sauce, 1 hour to bake and 30 minutes to rest",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 1 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Lasagna\" width=\"400\" height=\"400\"><rect x=\"6\" y=\"5\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"3\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"4\" y=\"6\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"5\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"6\" y=\"6\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"6\" width=\"2\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"9\" y=\"6\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"10\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"11\" y=\"6\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"12\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"3\" y=\"7\" width=\"10\" height=\"1\" fill=\"#fde68a\"/><rect x=\"3\" y=\"8\" width=\"10\" height=\"1\" fill=\"#c2412a\"/><rect x=\"3\" y=\"9\" width=\"10\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"5\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"6\" y=\"10\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"8\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"10\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"3\" y=\"11\" width=\"12\" height=\"1\" fill=\"#c2412a\"/><rect x=\"3\" y=\"12\" width=\"10\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"13\" y=\"12\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"16\" width=\"16\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        {
+          "group": "Meat Sauce",
+          "items": [
+            "Boneless Country-style pork ribs",
+            "Italian sausage, casings removed",
+            "Cooking oil",
+            "Onions, diced",
+            "{2} small carrots, diced",
+            "{2} celery stalks, diced",
+            "Garlic, minced",
+            "Dry white wine",
+            "Fresh basil, divided",
+            "Canned ground peeled tomatoes",
+            "Water",
+            "Salt",
+            "Freshly ground black pepper",
+            "Crushed red pepper flakes"
+          ]
+        },
+        {
+          "group": "Lasagna",
+          "items": [
+            "Regular dried lasagna noodles",
+            "Grated Pecorino cheese",
+            "Grated Parmesan cheese",
+            "Shredded low-moisture mozzarella",
+            "Ricotta cheese"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "group": "Making the Meat Sauce",
+          "items": [
+            "Heat a large pot and add cooking oil. Season the country-style pork ribs and arrange them in a single layer.",
+            "Brown the pork for approximately 5–7 minutes, allowing it to release naturally from the bottom of the pot before turning. Aim for a deep golden-brown crust on at least two or three sides.",
+            "Meanwhile, remove the casings from the spicy Italian sausage.",
+            "Transfer the browned pork to a bowl using a slotted spoon, leaving the rendered fat and browned bits in the pot.",
+            "Add the sausage to the same pot. Break it into small pieces and brown it in the rendered pork fat. It will finish cooking in the sauce.",
+            "Reduce the heat and transfer the sausage to the bowl containing the pork, leaving the fat and cooking juices behind.",
+            "Add the onions and a pinch of salt. Sauté until softened, adjusting the heat as necessary to keep the onions sizzling.",
+            "Add the carrots and celery. Cook until they begin to soften. They do not need to caramelize.",
+            "Add the garlic and sauté until fragrant, taking care to prevent it from burning.",
+            "Pour in the dry white wine and scrape the browned bits from the bottom of the pot.",
+            "While the wine reduces, fold a bundle of fresh basil together and secure it with butcher’s twine to create a bouquet garni. Add it to the pot.",
+            "Continue reducing the wine until the sharp alcoholic aroma dissipates.",
+            "Add the ground peeled tomatoes. Rinse the empty tomato cans with water and pour the water into the sauce. This allows the sauce to simmer longer without becoming excessively thick.",
+            "Season with freshly ground black pepper, salt and a small amount of crushed red pepper flakes. Bring to a simmer and taste for seasoning, keeping in mind that the sauce will concentrate as it cooks.",
+            "Reduce the heat to medium-low and return the pork, sausage and all accumulated juices to the pot.",
+            "Simmer gently for approximately 1½ hours, until the sauce develops a deep red color and the pork becomes tender enough to fall apart.",
+            "Remove and discard the tied basil bundle. Remove the pork, chop or shred it into small pieces, and return it to the sauce.",
+            "Tear additional fresh basil leaves and stir them into the sauce.",
+            "Add water as necessary to achieve a slightly loose consistency. The uncooked lasagna noodles will absorb considerable moisture during baking."
+          ]
+        },
+        {
+          "group": "Assembling the Lasagna",
+          "items": [
+            "Preheat the oven to 350°F.",
+            "Spread a generous layer of meat sauce across the bottom of a baking dish.",
+            "Arrange a layer of uncooked lasagna noodles over the sauce. Slight overlapping is fine.",
+            "Spread another layer of meat sauce directly over the noodles, ensuring they are thoroughly covered.",
+            "Sprinkle with grated Pecorino and Parmesan, followed by shredded low-moisture mozzarella.",
+            "Distribute small dollops of ricotta evenly across the surface, including the corners.",
+            "Add another layer of noodles and gently press down to compact the layers.",
+            "Repeat the layering process until the baking dish is filled, distributing the sauce and cheeses evenly throughout.",
+            "Finish with meat sauce and grated cheeses. Keep the ricotta confined to the interior layers so it remains moist and creamy."
+          ]
+        },
+        {
+          "group": "Baking",
+          "items": [
+            "Place the baking dish on a rimmed baking sheet to catch any overflowing sauce.",
+            "Loosely cover the lasagna with aluminum foil to retain moisture and allow the dried noodles to cook.",
+            "Bake at 350°F for 30 minutes.",
+            "Remove the foil and bake for an additional 30 minutes, until the cheese is golden brown and the edges are crispy.",
+            "Remove from the oven and allow the lasagna to rest for at least 30 minutes before slicing.",
+            "Cut completely through the layers and run a knife around the edges of the baking dish before lifting out individual portions."
+          ]
+        }
+      ],
+      "notes": [
+        "Use regular dried lasagna noodles without boiling them beforehand.",
+        "Use low-moisture mozzarella to prevent excess liquid.",
+        "Keep the meat sauce slightly thinner than you ordinarily would for pasta.",
+        "The lasagna can be refrigerated or portioned and frozen after resting."
+      ]
+    },
+    {
+      "title": "Lobster Pasta",
+      "intro": "This dish is a little fiddly, but it is well worth the effort, and much of the prep can be done ahead. The sauce is rich with the essence of lobster, balanced with a good kick of hot pepper. It needs a good chewy pasta like bucatini or thick spaghetti.",
+      "category": "Pasta",
+      "tags": [
+        "Pasta",
+        "Seafood",
+        "Italian"
+      ],
+      "cook_time": "1 hour",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 1.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Lobster Spaghetti\" width=\"400\" height=\"400\"><rect x=\"5\" y=\"3\" width=\"6\" height=\"1\" fill=\"#c2412a\"/><rect x=\"4\" y=\"4\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"6\" y=\"4\" width=\"1\" height=\"1\" fill=\"#8f2a1a\"/><rect x=\"7\" y=\"4\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"9\" y=\"4\" width=\"1\" height=\"1\" fill=\"#8f2a1a\"/><rect x=\"10\" y=\"4\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"12\" y=\"4\" width=\"1\" height=\"1\" fill=\"#8f2a1a\"/><rect x=\"13\" y=\"4\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"15\" y=\"4\" width=\"2\" height=\"1\" fill=\"#e45b31\"/><rect x=\"3\" y=\"5\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"4\" y=\"5\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"6\" y=\"5\" width=\"1\" height=\"1\" fill=\"#8f2a1a\"/><rect x=\"7\" y=\"5\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"9\" y=\"5\" width=\"1\" height=\"1\" fill=\"#8f2a1a\"/><rect x=\"10\" y=\"5\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"12\" y=\"5\" width=\"1\" height=\"1\" fill=\"#8f2a1a\"/><rect x=\"13\" y=\"5\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"15\" y=\"5\" width=\"2\" height=\"1\" fill=\"#e45b31\"/><rect x=\"2\" y=\"6\" width=\"2\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"4\" y=\"6\" width=\"10\" height=\"1\" fill=\"#8f2a1a\"/><rect x=\"14\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"15\" y=\"6\" width=\"2\" height=\"1\" fill=\"#e45b31\"/><rect x=\"3\" y=\"7\" width=\"3\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"6\" y=\"7\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"7\" y=\"7\" width=\"3\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"10\" y=\"7\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"11\" y=\"7\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"13\" y=\"7\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"14\" y=\"7\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"15\" y=\"7\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"2\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"3\" y=\"8\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"4\" y=\"8\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"5\" y=\"8\" width=\"3\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"8\" y=\"8\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"9\" y=\"8\" width=\"3\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"12\" y=\"8\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"13\" y=\"8\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"15\" y=\"8\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"16\" y=\"8\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"17\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"1\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"2\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"3\" y=\"9\" width=\"3\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"7\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"10\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"11\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"12\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"14\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"15\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"16\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"18\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"0\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"1\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"2\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"4\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"5\" y=\"10\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"6\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"7\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"8\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"9\" y=\"10\" width=\"3\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"13\" y=\"10\" width=\"3\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"16\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"17\" y=\"10\" width=\"3\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"13\" width=\"16\" height=\"1\" fill=\"#ffffff\"/><rect x=\"18\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"14\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"15\" width=\"14\" height=\"1\" fill=\"#ffffff\"/><rect x=\"17\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"16\" width=\"12\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"16\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"17\" width=\"12\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"7\" y=\"18\" width=\"6\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"13\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"19\" width=\"8\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{2} lobsters, 1½ pounds each",
+        "{2} tablespoons butter",
+        "{1} small carrot, chopped",
+        "{1} celery rib, chopped",
+        "{1} bay leaf",
+        "A few thyme sprigs",
+        "{2} tablespoons olive oil",
+        "{1} small onion, finely diced",
+        "{4} garlic cloves, minced",
+        "{1/2} teaspoon hot red pepper flakes (pepperoncino)",
+        "Salt and pepper",
+        "{1/2} cup white wine",
+        "{2} cups tomato purée",
+        "{1/2} cup heavy cream",
+        "{1} pound bucatini pasta, or other firm-textured dry pasta",
+        "{3} tablespoons chopped parsley",
+        "{1} teaspoon lemon zest"
+      ],
+      "steps": [
+        "Steam or boil lobsters for 6 minutes. Cool to room temperature under running water. Separate claws and tails from lobster heads. Remove tail meat from shell. Pull away black vein and discard, then cut meat into ½-inch slices and set aside. Crack claws with mallet, without removing meat, and set aside.",
+        "With a large knife, split lobster heads in half lengthwise. Remove and discard stomach sacks located just behind eyes (remove green tomalley also if you wish) and roughly chop tail shell. Heat butter in a wide saucepan or skillet over medium high heat. Add heads and shells, with any collected juices, and sauté for about 1 minute. Add carrot, celery, bay leaf and thyme and cook, stirring, for 1 minute more. Add 3 cups water and simmer rapidly for about 10 minutes to reduce by half. Strain, discarding shells, herbs and vegetables. You should yield 1½ cups rich lobster broth.",
+        "Wipe pan with paper towel and return to stovetop over medium-high heat. Warm the olive oil, then add diced onion, garlic and hot pepper flakes. Season generously with salt and pepper. Cook, stirring, until onions are completely soft, about 10 to 15 minutes. Take care not to let onion mixture brown.",
+        "Add wine and simmer rapidly for 2 minutes, then add tomato purée and lobster broth. Simmer for 5 minutes, then add cream and simmer until sauce has thickened somewhat, about 5 minutes more. Turn off heat and adjust seasoning (it should be spicy). You can prepare up to this point several hours in advance.",
+        "Bring a large pot of well-salted water to a boil. Add pasta and cook until al dente. Reheat sauce, add cracked lobster claws and simmer for 2 minutes. Add sliced lobster meat and cook for a minute or less, until just heated through. Mix parsley and lemon zest together. Drain pasta and add to sauce, tossing to coat noodles and distribute lobster meat, then transfer to a warm bowl or platter. Arrange one claw on top of each serving and sprinkle with parsley mixture."
+      ]
+    },
+    {
+      "title": "Ribeye Steak",
+      "intro": "This rub comes from Alan Ashkinaze, the longtime chef de cuisine for Laurent Manrique.",
+      "category": "Main Dishes",
+      "tags": [
+        "Beef"
+      ],
+      "cook_time": "30 minutes",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 2 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Ribeye Steak\" width=\"400\" height=\"400\"><rect x=\"8\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"8\" width=\"4\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"8\" y=\"8\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"10\" y=\"8\" width=\"3\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"4\" y=\"9\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"5\" y=\"9\" width=\"2\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"8\" y=\"9\" width=\"2\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"10\" y=\"9\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"11\" y=\"9\" width=\"2\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"13\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"14\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"16\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"2\" y=\"10\" width=\"3\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"5\" y=\"10\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"6\" y=\"10\" width=\"2\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"8\" y=\"10\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"9\" y=\"10\" width=\"2\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"13\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"14\" y=\"10\" width=\"3\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"2\" y=\"11\" width=\"10\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"12\" y=\"11\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"13\" y=\"11\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"15\" y=\"11\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"3\" y=\"12\" width=\"9\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"12\" y=\"12\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"16\" width=\"16\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{2} tablespoons kosher salt",
+        "{2} tablespoons freshly ground black pepper",
+        "{2} tablespoons light brown sugar",
+        "{1} tablespoon sweet paprika",
+        "{2} teaspoons garlic powder",
+        "{2} teaspoons onion powder",
+        "{1} tablespoon ancho-chili powder",
+        "{1} teaspoon celery seed",
+        "{1} teaspoon ground cumin",
+        "{1/2} teaspoon cayenne pepper, or to taste",
+        "{4} rib-eye steaks, 1½ inches thick, 12 to 14 ounces each"
+      ],
+      "steps": [
+        "Build a fire in your grill. If using a gas grill, turn all burners to high.",
+        "Combine spices in a medium-size bowl. Rub steaks all over with mixture, and set aside.",
+        "When all coals are covered with gray ash and the fire is hot (you can hold your hand 6 inches over the grill for only a few seconds), put steaks on grill directly over the coals, and cook until deeply seared, approximately 5 to 6 minutes. Turn the steaks over, and cook 6 to 8 minutes more for medium-rare. Remove steaks from grill, and allow to rest 5 to 7 minutes."
+      ]
+    },
+    {
+      "title": "Korean BBQ-Style Meatballs",
+      "intro": "These meatballs, inspired by traditional Korean barbecue, bring the savory-sweet flavors of caramelized meat without the need for a grill. As the meatballs bake, the soy sauce marries the garlic and scallions to create a glaze. This meatball mixture can be made ahead and left to marinate in the fridge for 3 hours or even overnight.",
+      "category": "Main Dishes",
+      "tags": [
+        "Beef"
+      ],
+      "cook_time": "20 minutes",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 1 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Korean BBQ-Style Meatballs\" width=\"400\" height=\"400\"><rect x=\"9\" y=\"2\" width=\"3\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"8\" y=\"3\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"9\" y=\"3\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"10\" y=\"3\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"11\" y=\"3\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"12\" y=\"3\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"8\" y=\"4\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"9\" y=\"4\" width=\"2\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"11\" y=\"4\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"12\" y=\"4\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"4\" y=\"5\" width=\"3\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"7\" y=\"5\" width=\"2\" height=\"1\" fill=\"#b07a4a\"/><rect x=\"9\" y=\"5\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"10\" y=\"5\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"11\" y=\"5\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"12\" y=\"5\" width=\"2\" height=\"1\" fill=\"#b07a4a\"/><rect x=\"14\" y=\"5\" width=\"3\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"3\" y=\"6\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"4\" y=\"6\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"5\" y=\"6\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"6\" y=\"6\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"7\" y=\"6\" width=\"4\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"11\" y=\"6\" width=\"2\" height=\"1\" fill=\"#b07a4a\"/><rect x=\"13\" y=\"6\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"14\" y=\"6\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"15\" y=\"6\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"16\" y=\"6\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"17\" y=\"6\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"1\" y=\"7\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"3\" y=\"7\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"4\" y=\"7\" width=\"3\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"7\" y=\"7\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"8\" y=\"7\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"9\" y=\"7\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"10\" y=\"7\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"12\" y=\"7\" width=\"1\" height=\"1\" fill=\"#b07a4a\"/><rect x=\"13\" y=\"7\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"14\" y=\"7\" width=\"3\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"17\" y=\"7\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"2\" y=\"8\" width=\"6\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"8\" y=\"8\" width=\"3\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"11\" y=\"8\" width=\"9\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"1\" y=\"9\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"2\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"4\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"5\" y=\"9\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#b07a4a\"/><rect x=\"8\" y=\"9\" width=\"4\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"13\" y=\"9\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"14\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"15\" y=\"9\" width=\"2\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"17\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"18\" y=\"9\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"19\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"0\" y=\"10\" width=\"1\" height=\"1\" fill=\"#b07a4a\"/><rect x=\"1\" y=\"10\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"2\" y=\"10\" width=\"3\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"5\" y=\"10\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"6\" y=\"10\" width=\"5\" height=\"1\" fill=\"#b07a4a\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"12\" y=\"10\" width=\"3\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"15\" y=\"10\" width=\"2\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"17\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"18\" y=\"10\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"19\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c94f3d\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"13\" width=\"16\" height=\"1\" fill=\"#ffffff\"/><rect x=\"18\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"14\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"15\" width=\"14\" height=\"1\" fill=\"#ffffff\"/><rect x=\"17\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"16\" width=\"12\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"16\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"17\" width=\"12\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"7\" y=\"18\" width=\"6\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"13\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"19\" width=\"8\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{1} pound ground beef (round or chuck)",
+        "{1/2} cup finely crushed Ritz crackers ({12} crackers)",
+        "{1/2} cup chopped scallions",
+        "{2} tablespoons low-sodium soy sauce",
+        "{2} tablespoons minced garlic",
+        "{1} teaspoon kosher salt (such as Diamond Crystal)",
+        "{1} teaspoon freshly ground black pepper"
+      ],
+      "steps": [
+        "Heat oven to 425 degrees. In a large bowl, combine all of the ingredients and use your hands to gently mix.",
+        "Shape the meat into 12 golf-ball-size rounds (about 2 inches in diameter), and arrange on a greased rimmed baking sheet.",
+        "Bake until golden and cooked through, about 15 minutes. Serve warm."
+      ],
+      "notes": [
+        "Leftover meatballs freeze well and can be reheated in the oven at 375 degrees until warmed through (about 20 minutes).",
+        "To make the Ritz crumbs, place the crackers in a resealable plastic bag and lightly crush them with the back of a wooden spoon or measuring cup."
+      ]
+    },
+    {
+      "title": "Roasted Carrots",
+      "intro": "Oven-roasted carrots tossed with lots of parsley and thyme, which offset the sweetness of the carrots. This recipe makes a soft and tender carrot in about 30 minutes in the oven, but if you like browned and caramelized edges, roast uncovered for all, or part, of the cooking time.",
+      "category": "Side Dishes",
+      "tags": [
+        "Sides",
+        "Vegetarian"
+      ],
+      "cook_time": "About 1 hour",
+      "servings": "6",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 -1 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Roasted Carrots\" width=\"400\" height=\"400\"><rect x=\"1\" y=\"4\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"2\" y=\"4\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"5\" y=\"4\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"6\" y=\"4\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"9\" y=\"4\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"10\" y=\"4\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"13\" y=\"4\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"14\" y=\"4\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"0\" y=\"5\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"1\" y=\"5\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"4\" y=\"5\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"5\" y=\"5\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"8\" y=\"5\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"9\" y=\"5\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"12\" y=\"5\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"13\" y=\"5\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"1\" y=\"6\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"2\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"5\" y=\"6\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"6\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"9\" y=\"6\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"10\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"13\" y=\"6\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"14\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"1\" y=\"7\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"2\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"5\" y=\"7\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"6\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"9\" y=\"7\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"10\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"13\" y=\"7\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"14\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"2\" y=\"8\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"3\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"6\" y=\"8\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"10\" y=\"8\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"11\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"14\" y=\"8\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"15\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"2\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"8\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"10\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"11\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"14\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"15\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2b134\"/><rect x=\"16\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"4\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"7\" y=\"10\" width=\"2\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"15\" y=\"10\" width=\"2\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#9ca3af\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{2} pounds carrots",
+        "{1} teaspoon fresh thyme leaves",
+        "{3} tablespoons extra virgin olive oil",
+        "Salt",
+        "freshly ground pepper",
+        "{1/2} teaspoon dried oregano",
+        "{3} tablespoons finely chopped flat-leaf parsley"
+      ],
+      "steps": [
+        "Heat the oven to 400 degrees. Meanwhile, peel the carrots and cut into 2-inch segments, then quarter or cut into sixths lengthwise depending on size. Chop the thyme.",
+        "Oil a sheet pan or a baking dish large enough to fit all of the carrots in a single layer. Place the carrots in a large bowl, and toss with the olive oil, salt, pepper, thyme and oregano. Spread in an even layer in the prepared pan or baking dish. Cover with foil, and place in the oven for 20 to 30 minutes. Uncover, and if the carrots are not yet tender, turn the heat down to 375 degrees and return to the oven for 5 to 10 more minutes. (For caramelized edges, roast uncovered for all, or part, of the cooking time.)",
+        "Add the parsley, stir gently, and taste and adjust salt and pepper. Serve hot, warm or at room temperature."
+      ],
+      "notes": [
+        "Advance preparation: These will keep for four to five days in the refrigerator."
+      ]
+    },
+    {
+      "title": "Shepherd’s Pie",
+      "intro": "Ground lamb tends to be fatty, so this recipe uses lean ground beef to compensate. If you prefer all beef, be sure to use something with a little more fat (and call it a cottage pie, if you like). And if you prefer all lamb, you may want to skim off some of the extra fat after browning the meat.",
+      "category": "Main Dishes",
+      "tags": [
+        "Beef"
+      ],
+      "cook_time": "1½ hours",
+      "servings": "6",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 1 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Shepherd’s Pie\" width=\"400\" height=\"400\"><rect x=\"2\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"5\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"8\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"11\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"14\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"17\" y=\"6\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"1\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"2\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"3\" y=\"7\" width=\"2\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"5\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"6\" y=\"7\" width=\"2\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"8\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"7\" width=\"2\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"12\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"14\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"15\" y=\"7\" width=\"2\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"17\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"18\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"2\" y=\"8\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"5\" y=\"8\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"8\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"9\" y=\"8\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"12\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"13\" y=\"8\" width=\"2\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"15\" y=\"8\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"16\" y=\"8\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"17\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"1\" y=\"9\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"4\" y=\"9\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"8\" y=\"9\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"11\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"13\" y=\"9\" width=\"1\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"14\" y=\"9\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"15\" y=\"9\" width=\"2\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"17\" y=\"9\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"1\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"2\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"3\" y=\"10\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"6\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"7\" y=\"10\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"10\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"11\" y=\"10\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"13\" y=\"10\" width=\"3\" height=\"1\" fill=\"#5b3a1f\"/><rect x=\"16\" y=\"10\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"17\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"18\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#007074\"/><rect x=\"19\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"15\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{2} tablespoons kosher salt, plus more for seasoning",
+        "{2 1/2} pounds (about {3} to {4} large) russet potatoes, peeled and quartered",
+        "{8} tablespoons unsalted butter",
+        "{1/2} cup whole milk",
+        "{1} cup shredded aged white Cheddar",
+        "Freshly ground black pepper",
+        "{1} small yellow onion, diced small (about {1 1/4} cups)",
+        "{2} medium carrots, peeled and diced small (about {1 1/4} cups)",
+        "{4} cloves garlic, minced",
+        "{4} sprigs fresh thyme",
+        "{2} 4-inch sprigs fresh rosemary",
+        "{3/4} pounds lean ground beef",
+        "{3/4} pounds ground lamb (or use all ground beef)",
+        "{1/3} cup tomato paste",
+        "{1} tablespoon all-purpose flour",
+        "{3/4} cup beef stock",
+        "{1} cup fresh parsley, chopped"
+      ],
+      "steps": [
+        "In a large pot, bring a gallon of water and 2 tablespoons salt to a boil over high heat. Add potatoes to boiling water and boil for about 15 to 20 minutes, until soft; a knife should go in with almost no resistance.",
+        "In a small saucepan or a microwave oven, heat 6 tablespoons of the butter and milk together until butter melts. Drain potatoes well and return to pot. Using a masher or a ricer, mash hot potatoes until smooth. Mix in the hot butter mixture, just until blended. Stir in the Cheddar. Season to taste with salt and pepper. Cover and set aside.",
+        "Heat the oven to 375 degrees. Melt the remaining 2 tablespoons of the butter in a large oven-safe skillet with high sides or an enameled cast-iron braiser (at least 2½-quart capacity) over medium heat. Add the onion, carrot, garlic, thyme and rosemary and cook, stirring often with a wooden spoon, until the onions are translucent and the carrots are just tender, about 10 minutes. Add the beef and the lamb and cook, breaking the meat up with a spoon, until it is no longer pink. (At this point, you can drain off some of the excess fat if you like.) Season the mixture to taste with salt and pepper.",
+        "Add the tomato paste and stir, cooking until it is well combined, another 2 to 3 minutes. Sprinkle the flour over the mixture and cook for 1 minute. Add the beef stock and cook, stirring, until the liquid has thickened slightly. Stir in the parsley and remove the thyme and rosemary stems. Season to taste with salt and pepper.",
+        "Top the meat mixture with dollops of the mashed potatoes then spread them out over the top. (Or transfer the meat mixture to a 3-quart casserole dish and spread into an even layer, and top with potatoes.) Transfer to the oven and, if the mixture is at the top edges of your pan, set a foil-lined baking sheet underneath the pan to catch any drips. Bake the pie until the potatoes have begun to brown and the edges are bubbling, about 30 minutes. Let stand at room temperature for 15 minutes before serving."
+      ]
+    },
+    {
+      "title": "Chicken Francese",
+      "intro": "If you can make chicken cutlets, you can make this lemony, buttery recipe; the only difference is an easy pan sauce that brightens the whole plate.",
+      "category": "Main Dishes",
+      "tags": [
+        "Chicken",
+        "Italian"
+      ],
+      "cook_time": "35 minutes",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 2 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Chicken Francese\" width=\"400\" height=\"400\"><rect x=\"7\" y=\"7\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"3\" y=\"8\" width=\"4\" height=\"1\" fill=\"#facc15\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"8\" y=\"8\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"14\" y=\"8\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"2\" y=\"9\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"3\" y=\"9\" width=\"4\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"8\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"11\" y=\"9\" width=\"3\" height=\"1\" fill=\"#facc15\"/><rect x=\"14\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"15\" y=\"9\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"2\" y=\"10\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"10\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"5\" y=\"10\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"6\" y=\"10\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"10\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"11\" y=\"10\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"14\" y=\"10\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"15\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"16\" y=\"10\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"3\" y=\"11\" width=\"6\" height=\"1\" fill=\"#facc15\"/><rect x=\"10\" y=\"11\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"11\" y=\"11\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"12\" y=\"11\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"13\" y=\"11\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"16\" y=\"11\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"3\" y=\"12\" width=\"8\" height=\"1\" fill=\"#fde68a\"/><rect x=\"11\" y=\"12\" width=\"5\" height=\"1\" fill=\"#facc15\"/><rect x=\"16\" y=\"12\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"16\" width=\"16\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{2} eggs",
+        "{2} tablespoons whole milk",
+        "{1} teaspoon salt, plus more for seasoning",
+        "{1/2} teaspoon ground black pepper, plus more for seasoning",
+        "{1} cup all-purpose flour",
+        "{1/3} cup olive oil",
+        "{1/3} cup vegetable oil",
+        "{4} to {6} large boneless, skinless chicken cutlets (buy the cutlets thinly sliced, or buy regular boneless breasts and slice them in half horizontally to make thin pieces)",
+        "{3} to {6} tablespoons unsalted butter",
+        "{1} lemon, thinly sliced, seeds removed (optional)",
+        "{1/2} cup dry white wine",
+        "Freshly squeezed juice of {1} lemon, more to taste",
+        "{2} cups chicken stock",
+        "{3} to {4} tablespoons freshly minced parsley"
+      ],
+      "steps": [
+        "In a wide, shallow bowl, whisk eggs, milk, salt and pepper until blended. Place the flour in a separate bowl. Line a baking sheet with paper towels.",
+        "In a wide skillet, heat olive and vegetable oils over medium heat until shimmering.",
+        "Working in batches to avoid crowding the pan, lightly dredge the chicken in flour and shake off any excess. Dip into egg batter, let excess batter drip back into the bowl and place in the skillet. Fry, turning once, until golden brown on both sides, about 4 minutes per side. Adjust the heat as the cutlets cook so they brown slowly and evenly, with a steady bubbling. Transfer to the paper-towel-lined pan and repeat with remaining cutlets.",
+        "When all cutlets are browned, remove the pan from the heat and pour off the oil. Wipe out the pan with paper towels. Return the pan to low heat.",
+        "If making the lemon slices (if not, skip to Step 6 below): Melt 3 tablespoons of the butter and then scatter the lemon slices over the bottom of the pan. Cook, stirring gently occasionally, until the lemon slices are golden and browning around the edges, about 3 minutes. Scoop out the lemon slices and set them aside.",
+        "Add 3 tablespoons of butter, the wine and lemon juice and bring to a boil. Boil until the liquid is syrupy, 3 to 4 minutes. Pour in the stock, bring to a boil and cook until thickened into a sauce, about 5 minutes. (It will thicken more when you add the cutlets.) Taste and adjust the seasonings with lemon, salt and pepper; it should be quite lemony and not too salty.",
+        "Reduce the heat, tuck the cutlets into the pan and simmer very gently until the sauce is velvety and the chicken pieces are heated through, about 4 minutes. Turn the cutlets over occasionally in the sauce. Place the browned lemon slices on top. Sprinkle with chopped parsley and serve, spooning some of the sauce over each serving."
+      ]
+    },
+    {
+      "title": "Stir-Fried Pork and Pineapple",
+      "intro": "This lively stir-fry comes together in about a half-hour and is easily doubled or tripled for a crowd.",
+      "category": "Main Dishes",
+      "tags": [
+        "Pork"
+      ],
+      "cook_time": "About 30 minutes",
+      "servings": "2",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Stir-Fried Pork and Pineapple\" width=\"400\" height=\"400\"><rect x=\"5\" y=\"6\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"10\" y=\"6\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"5\" y=\"7\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"6\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"7\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"10\" y=\"7\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"1\" y=\"8\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"3\" y=\"8\" width=\"1\" height=\"1\" fill=\"#c9825a\"/><rect x=\"4\" y=\"8\" width=\"1\" height=\"1\" fill=\"#8a4f2c\"/><rect x=\"5\" y=\"8\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"6\" y=\"8\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"8\" y=\"8\" width=\"2\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"10\" y=\"8\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"11\" y=\"8\" width=\"2\" height=\"1\" fill=\"#c9825a\"/><rect x=\"13\" y=\"8\" width=\"1\" height=\"1\" fill=\"#8a4f2c\"/><rect x=\"1\" y=\"9\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"2\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"4\" y=\"9\" width=\"2\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"7\" y=\"9\" width=\"2\" height=\"1\" fill=\"#c9825a\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"10\" y=\"9\" width=\"2\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"13\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"1\" y=\"10\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"2\" y=\"10\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"4\" y=\"10\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"5\" y=\"10\" width=\"2\" height=\"1\" fill=\"#c9825a\"/><rect x=\"7\" y=\"10\" width=\"1\" height=\"1\" fill=\"#8a4f2c\"/><rect x=\"8\" y=\"10\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"9\" y=\"10\" width=\"2\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"13\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"14\" y=\"10\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"0\" y=\"11\" width=\"16\" height=\"1\" fill=\"#374151\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#374151\"/><rect x=\"1\" y=\"12\" width=\"1\" height=\"1\" fill=\"#9ca3af\"/><rect x=\"2\" y=\"12\" width=\"18\" height=\"1\" fill=\"#374151\"/><rect x=\"1\" y=\"13\" width=\"19\" height=\"1\" fill=\"#374151\"/><rect x=\"2\" y=\"14\" width=\"12\" height=\"1\" fill=\"#374151\"/></svg>",
+      "ingredients": [
+        {
+          "group": "For the Pork",
+          "items": [
+            "{8} ounces boneless pork shoulder or loin, trimmed of fat",
+            "{2} teaspoons soy sauce",
+            "{1} teaspoon vegetable oil",
+            "{1} teaspoon cornstarch"
+          ]
+        },
+        {
+          "group": "For the Sauce",
+          "items": [
+            "{2} tablespoons rice vinegar",
+            "{1} tablespoon sugar",
+            "{1} tablespoon soy sauce",
+            "{1/2} teaspoon salt"
+          ]
+        },
+        {
+          "group": "For the Stir-Fry",
+          "items": [
+            "{8} pieces dried black fungus, like cloud ears, each about 1 inch wide (see note)",
+            "{3} scallions, including green tops",
+            "{2} tablespoons vegetable oil",
+            "{2} tablespoons thinly slivered fresh ginger",
+            "{8} ounces fresh pineapple, cut into ¾-inch chunks (about {1} cup)"
+          ]
+        }
+      ],
+      "steps": [
+        "For the pork: Cut the pork into slices ⅛ inch thick, 2 inches long and 1 inch wide. In a small bowl, stir together the soy sauce, oil and cornstarch, and mix with the pork.",
+        "For the sauce: In a small bowl mix the vinegar, sugar, soy sauce and salt.",
+        "Rinse the fungus. In a medium bowl, soak the fungus in hot water until soft and pliable, 5 to 15 minutes, and then drain. Pinch out and discard any hard, knobby centers. Cut the fungus into 1-inch pieces. Trim the ends off the scallions, and then chop them, including green tops, into 2-inch lengths.",
+        "Set a wok or a large frying pan over high heat. When the pan is hot, after about 1 minute, add the oil and rotate the pan to spread. Add the ginger and pork; stir-fry until the meat is lightly browned, about 2 minutes. Add the pineapple, black fungus, sauce mixture and scallions. Stir-fry until pineapple is hot, 1 to 2 minutes. Transfer to a serving dish."
+      ],
+      "notes": [
+        "Dried black fungus is available at most Asian grocery stores."
+      ]
+    },
+    {
+      "title": "Skillet Chicken and Pearl Couscous With Moroccan Spices",
+      "intro": "Briefly marinate bone-in chicken thighs in lime juice, garlic, cumin and olive oil, then brown and set aside. (If you’re short on time, skip the marinade; simply add the ground cumin when you’re toasting the other spices in the chicken fat.) Can substitute sriracha if you don’t have harissa or can leave out entirely for a milder flavor",
+      "category": "Main Dishes",
+      "tags": [
+        "Chicken",
+        "Mediterranean"
+      ],
+      "cook_time": "1 hour",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Skillet Chicken and Pearl Couscous With Moroccan Spices\" width=\"400\" height=\"400\"><rect x=\"3\" y=\"6\" width=\"3\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"9\" y=\"6\" width=\"3\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"2\" y=\"7\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"3\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"4\" y=\"7\" width=\"3\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"8\" y=\"7\" width=\"3\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"12\" y=\"7\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"3\" y=\"8\" width=\"3\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"6\" y=\"8\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"8\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"8\" width=\"3\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"12\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"13\" y=\"8\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"2\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"5\" y=\"9\" width=\"1\" height=\"1\" fill=\"#1f2937\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"8\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"10\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"11\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"13\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"1\" y=\"10\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"2\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ea7a2a\"/><rect x=\"4\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"5\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"6\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"8\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"10\" width=\"1\" height=\"1\" fill=\"#1f2937\"/><rect x=\"10\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"13\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"14\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"0\" y=\"11\" width=\"16\" height=\"1\" fill=\"#374151\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#374151\"/><rect x=\"1\" y=\"12\" width=\"1\" height=\"1\" fill=\"#9ca3af\"/><rect x=\"2\" y=\"12\" width=\"18\" height=\"1\" fill=\"#374151\"/><rect x=\"1\" y=\"13\" width=\"19\" height=\"1\" fill=\"#374151\"/><rect x=\"2\" y=\"14\" width=\"12\" height=\"1\" fill=\"#374151\"/></svg>",
+      "ingredients": [
+        "{2 1/2} pounds bone-in, skin-on chicken thighs (about {6} thighs)",
+        "{1} teaspoon fresh lime zest plus {1/4} cup juice (from {2} limes)",
+        "{3} tablespoons olive oil",
+        "{3} large garlic cloves, roughly chopped",
+        "{1 1/2} teaspoons ground cumin",
+        "Kosher salt and black pepper",
+        "{2} tablespoons grapeseed or canola oil",
+        "{1} large leek, trimmed, rinsed of grit then thinly sliced into rings (about {1 1/2} cups), or {1} medium yellow onion, chopped",
+        "{1} tablespoon harissa paste, tomato paste or chile-garlic sauce",
+        "{1} teaspoon ground turmeric",
+        "{1/2} teaspoon ground cinnamon",
+        "{1 1/4} cups pearl couscous or orzo",
+        "{1 1/2} cups chicken stock or vegetable stock",
+        "{1/2} cup roughly chopped mixed tender herbs such as parsley, cilantro and mint (optional)"
+      ],
+      "steps": [
+        "In a large bowl, combine the chicken thighs, lime juice, olive oil, garlic and cumin. Season well with salt and pepper and stir together until the chicken is well coated in the marinade; set aside at room temperature for 25 to 30 minutes.",
+        "In a deep, 12-inch skillet or Dutch oven with a lid, heat the grapeseed or canola oil over medium-high. When it shimmers, lift the chicken out of the marinade, allowing any excess liquid to drip back into the bowl, then add the chicken to the skillet, skin-side down. Working in batches, if necessary, to avoid crowding the pan, cook until the chicken is well browned on both sides, about 6 minutes per side. Remove and set aside on a plate.",
+        "Reduce heat to medium, add the leek and cook, stirring occasionally, until soft and translucent, 3 to 4 minutes, scraping up any brown bits that have formed on the bottom of the pan. Stir in the harissa paste, turmeric and cinnamon, and cook until lightly toasted, 1 to 2 minutes. Season well with salt.",
+        "Add the couscous to the pan and stir until well coated in the spiced leek oil. Add the stock and bring to a boil. Turn heat to low and add the chicken back to the pan, skin-side up, along with any accumulated juices. Cover and simmer until the couscous is al dente and the chicken is cooked through, 10 to 15 minutes. If you’re lucky, some of the couscous may slightly stick to the bottom of the pan, creating well-seasoned crispy bites.",
+        "Remove from the heat and remove the lid. Scatter with the herbs, if using, and the lime zest, then serve from the pan."
+      ],
+      "notes": [
+        "You can marinate the chicken a day in advance if you want to get ahead of the game, just make sure to bring the chicken to room temperature before you begin cooking."
+      ]
+    },
+    {
+      "title": "Rigatoni Alla Zozzona",
+      "intro": "Rigatoni alla zozzona combines the ingredients of the four pasta dishes for which Romans are famous: amatriciana, cacio e pepe, carbonara and gricia. Rigatoni alla zozzona (which loosely translates to a big mess) is more of a kitchen sink approach, marrying the ingredients of the four pastas (tomato sauce, black pepper, egg yolks, cheese and guanciale) with sausage.",
+      "category": "Pasta",
+      "tags": [
+        "Pasta",
+        "Pork",
+        "Italian"
+      ],
+      "cook_time": "30 minutes",
+      "servings": "4 to 6",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 2.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Rigatoni Alla Zozzona\" width=\"400\" height=\"400\"><rect x=\"6\" y=\"5\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"8\" y=\"5\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"9\" y=\"5\" width=\"1\" height=\"1\" fill=\"#8b4a2b\"/><rect x=\"10\" y=\"5\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"11\" y=\"5\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"12\" y=\"5\" width=\"2\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"4\" y=\"6\" width=\"2\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"6\" y=\"6\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"7\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"8\" y=\"6\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"9\" y=\"6\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"10\" y=\"6\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"12\" y=\"6\" width=\"4\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"3\" y=\"7\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"5\" y=\"7\" width=\"1\" height=\"1\" fill=\"#8b4a2b\"/><rect x=\"6\" y=\"7\" width=\"4\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"10\" y=\"7\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"12\" y=\"7\" width=\"5\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"2\" y=\"8\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"3\" y=\"8\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"4\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"5\" y=\"8\" width=\"2\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"7\" y=\"8\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"9\" y=\"8\" width=\"3\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"12\" y=\"8\" width=\"1\" height=\"1\" fill=\"#8b4a2b\"/><rect x=\"13\" y=\"8\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"15\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"16\" y=\"8\" width=\"2\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"1\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"4\" y=\"9\" width=\"2\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"8\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"10\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"13\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"14\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"15\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"16\" y=\"9\" width=\"1\" height=\"1\" fill=\"#8b4a2b\"/><rect x=\"17\" y=\"9\" width=\"2\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"0\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"1\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"2\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"4\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"6\" y=\"10\" width=\"2\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"8\" y=\"10\" width=\"1\" height=\"1\" fill=\"#8b4a2b\"/><rect x=\"9\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"10\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"13\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"15\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"17\" y=\"10\" width=\"3\" height=\"1\" fill=\"#ef8f6a\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"13\" width=\"16\" height=\"1\" fill=\"#ffffff\"/><rect x=\"18\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"14\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"15\" width=\"14\" height=\"1\" fill=\"#ffffff\"/><rect x=\"17\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"16\" width=\"12\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"16\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"17\" width=\"12\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"7\" y=\"18\" width=\"6\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"13\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"19\" width=\"8\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "Kosher salt",
+        "{1} pound large rigatoni",
+        "{2} teaspoons extra-virgin olive oil",
+        "{4} ounces guanciale (or pancetta), cut into 2-inch matchsticks",
+        "{1} small yellow onion, minced",
+        "{1} pound hot or sweet Italian sausages (about {4} to {5} sausages), casings removed",
+        "{2} tablespoons tomato paste",
+        "{3} cups cherry tomatoes (about {12} ounces)",
+        "{1} cup red wine",
+        "{4} egg yolks",
+        "{1/4} cup grated Pecorino Romano, plus more to taste",
+        "{1} teaspoon freshly cracked black pepper"
+      ],
+      "steps": [
+        "Bring a large pot of salted water to boil. Once the water comes to a boil, cook the pasta according to package directions until al dente. Reserve ¼ cup of pasta water, then drain pasta.",
+        "Meanwhile, prepare the sauce: Add the olive oil to a deep, large skillet and heat over medium-low. Add the guanciale in an even layer and cook, stirring occasionally, until the fat renders and the strips start to crisp, about 5 minutes. Using a slotted spoon, remove guanciale to a small dish and set aside. Transfer the pan drippings to a small bowl, leaving about 1 tablespoon in the skillet.",
+        "Increase heat to medium-high and stir the onion into the pan drippings, allowing it to soften, about 1 minute. Add the sausage and 1 teaspoon salt and break up the meat into small pieces. Cook, stirring occasionally, until the sausage has browned, about 5 minutes.",
+        "Stir in the tomato paste, then the cherry tomatoes. Decrease heat to medium and stir in the wine. Cover the sauce with a lid and cook for 5 minutes.",
+        "Remove the lid and, using the back of a spoon, break up the tomatoes and incorporate them into the sauce. Allow the sauce to cook, uncovered, for 5 more minutes.",
+        "In a small bowl, combine the egg yolks, ¼ cup cheese, the pepper and 1 tablespoon of the reserved guanciale drippings.",
+        "Add the pasta and guanciale to the simmering sauce and stir to coat.",
+        "Stir 2 tablespoons of the pasta water into the egg mixture. Turn off the heat and stir the egg mixture into the pasta until coated and glossy, adding 2 tablespoons more pasta water if needed. Transfer the pasta to a serving dish and top with additional cheese, if desired."
+      ]
+    },
+    {
+      "title": "Pasta Amatriciana",
+      "intro": "Pasta amatriciana is a traditional Roman dish that features a sauce of guanciale (salt-cured pork jowl), tomato, pecorino romano and chiles. Some variations include onion and white wine. The final product tastes much more complex than the ingredient list would suggest.",
+      "category": "Pasta",
+      "tags": [
+        "Pasta",
+        "Pork",
+        "Italian"
+      ],
+      "cook_time": "25 minutes",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 2.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Pasta Amatriciana\" width=\"400\" height=\"400\"><rect x=\"6\" y=\"5\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"7\" y=\"5\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"8\" y=\"5\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"9\" y=\"5\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"10\" y=\"5\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"11\" y=\"5\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"13\" y=\"5\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"4\" y=\"6\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"6\" y=\"6\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"7\" y=\"6\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"9\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"10\" y=\"6\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"11\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"12\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"13\" y=\"6\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"14\" y=\"6\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"15\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"3\" y=\"7\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"4\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"5\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"6\" y=\"7\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"8\" y=\"7\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"9\" y=\"7\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"12\" y=\"7\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"14\" y=\"7\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"15\" y=\"7\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"2\" y=\"8\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"4\" y=\"8\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"5\" y=\"8\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"6\" y=\"8\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"8\" y=\"8\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"9\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"10\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"11\" y=\"8\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"13\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"14\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"15\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"16\" y=\"8\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"17\" y=\"8\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"1\" y=\"9\" width=\"3\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"4\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"5\" y=\"9\" width=\"2\" height=\"1\" fill=\"#e45b31\"/><rect x=\"7\" y=\"9\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"10\" y=\"9\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"13\" y=\"9\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"15\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"16\" y=\"9\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"17\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"0\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"1\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"4\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"6\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"7\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"9\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"10\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"13\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"15\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"16\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"18\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"19\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f2d27a\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"13\" width=\"16\" height=\"1\" fill=\"#ffffff\"/><rect x=\"18\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"14\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"15\" width=\"14\" height=\"1\" fill=\"#ffffff\"/><rect x=\"17\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"16\" width=\"12\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"16\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"17\" width=\"12\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"7\" y=\"18\" width=\"6\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"13\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"19\" width=\"8\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{2} tablespoons extra-virgin olive oil",
+        "{4} ounces guanciale or pancetta, chopped into ¼-inch cubes ({3/4} cup)",
+        "{1} (28-ounce) can whole tomatoes, crushed with your hands in a bowl",
+        "{1/8} teaspoon black pepper, plus more to taste",
+        "{1/8} teaspoon red-pepper flakes",
+        "Kosher salt (such as Diamond Crystal)",
+        "{1} pound dried bucatini",
+        "{3/4} cup grated Pecorino Romano, plus more for garnish"
+      ],
+      "steps": [
+        "In a large (12-inch) skillet, heat olive oil over medium. Add guanciale and cook, stirring occasionally, until golden, about 5 minutes. To the skillet, add tomatoes, black pepper and red-pepper flakes, and season with salt. Cook, stirring occasionally and smashing tomatoes with the back of a wooden spoon, until tomatoes have broken down and sauce is thickened, about 15 minutes.",
+        "Meanwhile, in a large pot of salted water, cook pasta according to package directions until just shy of al dente. Reserve 1 cup of the pasta cooking water and drain.",
+        "Add pasta, tomato sauce and ½ cup of pasta cooking water back to the large pasta pot and stir vigorously over medium-high heat until pasta is evenly coated in the sauce, about 1 minute. (Add more pasta water if sauce is dry.) Remove from heat, stir in the cheese and season to taste with salt.",
+        "Divide pasta among bowls and garnish with more cheese and black pepper."
+      ]
+    },
+    {
+      "title": "Spaghetti Carbonara",
+      "intro": "Don’t let the hot debate whether this dish is Roman or American distract you from the real goal: creaminess.",
+      "category": "Pasta",
+      "tags": [
+        "Pasta",
+        "Pork",
+        "Italian"
+      ],
+      "cook_time": "30 minutes",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 1.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Spaghetti Carbonara\" width=\"400\" height=\"400\"><rect x=\"10\" y=\"3\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"9\" y=\"4\" width=\"3\" height=\"1\" fill=\"#facc15\"/><rect x=\"6\" y=\"5\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"5\" width=\"1\" height=\"1\" fill=\"#1f2937\"/><rect x=\"10\" y=\"5\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"11\" y=\"5\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"6\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"8\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"9\" y=\"6\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"11\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"12\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"13\" y=\"6\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"14\" y=\"6\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"3\" y=\"7\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"6\" y=\"7\" width=\"1\" height=\"1\" fill=\"#1f2937\"/><rect x=\"7\" y=\"7\" width=\"4\" height=\"1\" fill=\"#fde68a\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"12\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"13\" y=\"7\" width=\"1\" height=\"1\" fill=\"#1f2937\"/><rect x=\"14\" y=\"7\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"16\" y=\"7\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"2\" y=\"8\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"5\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"6\" y=\"8\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"8\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"10\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"11\" y=\"8\" width=\"1\" height=\"1\" fill=\"#1f2937\"/><rect x=\"12\" y=\"8\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"14\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"15\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"16\" y=\"8\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"1\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"2\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#1f2937\"/><rect x=\"4\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"5\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"8\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f6c9b8\"/><rect x=\"10\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"11\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"13\" y=\"9\" width=\"4\" height=\"1\" fill=\"#fde68a\"/><rect x=\"17\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"18\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"0\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"1\" y=\"10\" width=\"4\" height=\"1\" fill=\"#fde68a\"/><rect x=\"5\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"6\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"10\" width=\"1\" height=\"1\" fill=\"#1f2937\"/><rect x=\"8\" y=\"10\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"10\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"13\" y=\"10\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"15\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"16\" y=\"10\" width=\"1\" height=\"1\" fill=\"#1f2937\"/><rect x=\"17\" y=\"10\" width=\"3\" height=\"1\" fill=\"#fde68a\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"13\" width=\"16\" height=\"1\" fill=\"#ffffff\"/><rect x=\"18\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"14\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"15\" width=\"14\" height=\"1\" fill=\"#ffffff\"/><rect x=\"17\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"16\" width=\"12\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"16\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"17\" width=\"12\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"7\" y=\"18\" width=\"6\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"13\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"19\" width=\"8\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "Salt",
+        "{2} large eggs and {2} large yolks, room temperature",
+        "{1} ounce (about {1/3} packed cup) grated pecorino Romano, plus additional for serving",
+        "{1} ounce (about {1/3} packed cup) grated Parmesan",
+        "Coarsely ground black pepper",
+        "{1} tablespoon olive oil",
+        "{3 1/2} ounces of slab guanciale, pancetta or bacon, sliced into pieces about ¼ inch thick by ⅓ inch square",
+        "{12} ounces spaghetti (about {3/4} box)"
+      ],
+      "steps": [
+        "Place a large pot of lightly salted water (no more than 1 tablespoon salt) over high heat, and bring to a boil. Fill a large bowl with hot water (to warm the bowl for serving), and set aside.",
+        "In a mixing bowl, whisk together the eggs, yolks and pecorino and Parmesan. Season with a pinch of salt and generous black pepper.",
+        "Set the water to boil. Meanwhile, heat oil in a large skillet over medium heat, add the pork, and sauté until the fat just renders, on the edge of crispness but not hard. Remove from heat and set aside.",
+        "Add pasta to the water and boil until a bit firmer than al dente. Just before pasta is ready, reheat guanciale in skillet, if needed. Reserve 1 cup of pasta water, then drain pasta and add to the skillet over low heat. Stir for a minute or so.",
+        "Empty serving bowl of hot water. Dry it and add hot pasta mixture. Stir in cheese mixture, adding some reserved pasta water if needed for creaminess. Serve immediately, dressing it with a bit of additional grated pecorino and pepper."
+      ],
+      "notes": [
+        "Why does the temperature matter so much for spaghetti carbonara? If cold eggs are added to hot pasta, they can overheat and scramble, breaking into small pieces, rather than emulsifying and creating a creamy sauce. It is important to use room temperature eggs and to remove the pasta from the heat before stirring with the sauce in order for the sauce to turn creamy rather than curdled. (Some recipes use a splash of heavy cream as well, which helps ensure a silky sauce.)",
+        "How can I reheat carbonara? This is a dish that is best enjoyed as soon as it is made, when its sauce is at its satiny best. After the sauce sits, it can thicken and clump. If you’d like to reheat it, you can moisten it with a little bit of water or heavy cream before reheating."
+      ]
+    },
+    {
+      "title": "Baby Back Ribs With Sweet and Sour Glaze",
+      "intro": "This sticky baby back ribs recipe needs just two things: time in the oven and a jammy, savory sauce.",
+      "category": "Main Dishes",
+      "tags": [
+        "Pork",
+        "Slow-Cooked"
+      ],
+      "cook_time": "2½ hours",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 2.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Baby Back Ribs With Sweet and Sour Glaze\" width=\"400\" height=\"400\"><rect x=\"3\" y=\"8\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"4\" y=\"8\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"5\" y=\"8\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"6\" y=\"8\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"8\" y=\"8\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"9\" y=\"8\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"10\" y=\"8\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"11\" y=\"8\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"12\" y=\"8\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"13\" y=\"8\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"2\" y=\"9\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"3\" y=\"9\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"5\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"6\" y=\"9\" width=\"3\" height=\"1\" fill=\"#c2412a\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"10\" y=\"9\" width=\"4\" height=\"1\" fill=\"#c2412a\"/><rect x=\"14\" y=\"9\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"2\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"4\" y=\"10\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"6\" y=\"10\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"7\" y=\"10\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"9\" y=\"10\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"10\" y=\"10\" width=\"2\" height=\"1\" fill=\"#c2412a\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"1\" fill=\"#e45b31\"/><rect x=\"13\" y=\"10\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"14\" y=\"10\" width=\"1\" height=\"1\" fill=\"#c2412a\"/><rect x=\"2\" y=\"11\" width=\"13\" height=\"1\" fill=\"#c2412a\"/><rect x=\"3\" y=\"12\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"5\" y=\"12\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"7\" y=\"12\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"9\" y=\"12\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"11\" y=\"12\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"13\" y=\"12\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"16\" width=\"16\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{1} large rack baby back pork ribs ({3} to {3 1/2} pounds)",
+        "{1 1/2} teaspoons coarse kosher salt",
+        "{1} teaspoon onion powder",
+        "{1/2} teaspoon freshly ground black pepper",
+        "{4} garlic cloves, crushed but left whole",
+        "{3/4} cup Concord grape jelly",
+        "{2} tablespoons rice vinegar",
+        "{1} tablespoon soy sauce"
+      ],
+      "steps": [
+        "Position an oven rack 6 inches from the broiler and another rack on the bottom of the oven. Heat the oven to 325 degrees. If you’d like to remove the membrane from the bony underside of the ribs, use a small knife to release one corner of the thin membrane, then pull off the rest with your hands and discard.",
+        "In a small bowl, stir together the salt, onion powder and black pepper. Season the ribs on both sides with the spice mixture. Wrap the ribs tightly in aluminum foil as if wrapping a present, place on a sheet pan flesh-side down and bake on the bottom rack until the meat is tender and pulls away easily from the bones, 2 to 2½ hours.",
+        "Remove the ribs from the oven, then heat the broiler. Unwrap the ribs and, reserving the foil with its juices, transfer the ribs to the sheet pan flesh-side up. Carefully tip the juices from the foil into a large skillet. Stir in the garlic, jelly, vinegar and soy sauce, and bring to a simmer over medium-high. Cook, whisking occasionally, until the glaze is syrupy and reduced by about half, 5 to 7 minutes. Remove from the heat.",
+        "Brush or spoon half of the glaze, including the garlic cloves, over the ribs. Place back in the oven and broil until charred in spots, 1 to 3 minutes. (Don’t step away!)",
+        "Place the ribs on a cutting board and spoon over the rest of the glaze. Cut between the bones into individual riblets and transfer to a large platter to serve."
+      ]
+    },
+    {
+      "title": "Chicken Cordon Bleu",
+      "intro": "This classic French chicken dish. The roulade is coated in egg and bread crumbs, then pan-fried until golden brown, and a simple white wine cream sauce finishes it off.",
+      "category": "Main Dishes",
+      "tags": [
+        "Chicken"
+      ],
+      "cook_time": "45 minutes, plus at least 15 minutes to chill",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 2.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Chicken Cordon Bleu\" width=\"400\" height=\"400\"><rect x=\"2\" y=\"8\" width=\"6\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"11\" y=\"8\" width=\"4\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"1\" y=\"9\" width=\"2\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"4\" y=\"9\" width=\"3\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"8\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"10\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"11\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"13\" y=\"9\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"15\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"1\" y=\"10\" width=\"7\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"8\" y=\"10\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"10\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"12\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"14\" y=\"10\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"15\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"1\" y=\"11\" width=\"1\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"2\" y=\"11\" width=\"1\" height=\"1\" fill=\"#9a5a22\"/><rect x=\"3\" y=\"11\" width=\"6\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"10\" y=\"11\" width=\"1\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"11\" y=\"11\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"12\" y=\"11\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"14\" y=\"11\" width=\"1\" height=\"1\" fill=\"#f2a99c\"/><rect x=\"15\" y=\"11\" width=\"1\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"17\" y=\"11\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"2\" y=\"12\" width=\"6\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"11\" y=\"12\" width=\"4\" height=\"1\" fill=\"#d08a3c\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"16\" width=\"16\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{4} large boneless and skinless chicken breast halves (about {1 1/2} pounds)",
+        "{4} thin slices smoked ham",
+        "{2} ounces Swiss cheese, cut into {4} equal strips",
+        "{1/4} cup all-purpose flour",
+        "{1/2} teaspoon table salt",
+        "{1/4} teaspoon black pepper",
+        "{1} large egg, beaten",
+        "{3/4} cup fresh bread crumbs",
+        "{1/4} cup unsalted butter",
+        "{1/2} cup plus {2} tablespoons chicken stock",
+        "{3/4} cup white wine, heavy cream or additional chicken stock"
+      ],
+      "steps": [
+        "Lay the chicken breasts between pieces of wax paper and use a mallet to pound them to ¼-inch to ⅛-inch thick. Take care not to pound holes in the chicken. Layer each breast with the ham, then place a strip of cheese in the center. Roll up to completely enclose the ham and cheese and secure with toothpicks.",
+        "In a medium bowl, combine the flour, salt and pepper. Lightly dredge the chicken in the seasoned flour, then dip in the egg and coat with bread crumbs. Place on a baking sheet and chill at least 15 minutes and up to 4 hours.",
+        "In a large skillet over medium heat, heat the butter. Add the chicken and cook, turning carefully with tongs, until browned, about 8 to 10 minutes. Add ½ cup of the stock to the skillet, reduce the heat to medium-low, cover and simmer until the chicken is cooked through, 10 to 15 minutes. Move the chicken to a warm platter.",
+        "Add the remaining 2 tablespoons of stock to the skillet, raise the heat to high, and cook, stirring up browned bits clinging to the bottom, for 1 minute. Add the wine (or heavy cream or additional stock), lower the heat and simmer, uncovered, until the consistency of gravy, about 45 seconds. Pour over the chicken breasts and serve."
+      ]
+    },
+    {
+      "title": "Pork Chile Verde",
+      "intro": "Chile verde is a classic Mexican pork stew with tender braised pork in a tangy sauce of tomatillos, green chiles and garlic. Tomatillos, poblano chiles, jalapeño and garlic cloves are broiled until nicely charred and deep golden, then puréed with fresh cilantro to create the vibrant smoky sauce. Choose tomatillos that are plump, unblemished and firm. (Soft tomatillos are overripe.) If poblano chiles aren’t available, feel free to substitute with Anaheim or Cubanelle peppers. Sweet onion (such as Vidalia) is called for here to start the stew, as the extra natural sugar in the onion helps balance the tart tomatillos. Tuck any leftovers into tortillas for fantastic tacos the next day.",
+      "category": "Main Dishes",
+      "tags": [
+        "Pork",
+        "Mexican",
+        "Soups & Stews"
+      ],
+      "cook_time": "2½ hours, 15 minutes of prep and 2¼ hours of cooking",
+      "servings": "4",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 -1.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Pork Chile Verde\" width=\"400\" height=\"400\"><rect x=\"12\" y=\"0\" width=\"1\" height=\"1\" fill=\"#ffffff\" opacity=\".7\"/><rect x=\"7\" y=\"1\" width=\"1\" height=\"1\" fill=\"#ffffff\" opacity=\".7\"/><rect x=\"13\" y=\"1\" width=\"1\" height=\"1\" fill=\"#ffffff\" opacity=\".7\"/><rect x=\"8\" y=\"2\" width=\"1\" height=\"1\" fill=\"#ffffff\" opacity=\".7\"/><rect x=\"12\" y=\"2\" width=\"1\" height=\"1\" fill=\"#ffffff\" opacity=\".7\"/><rect x=\"7\" y=\"3\" width=\"1\" height=\"1\" fill=\"#ffffff\" opacity=\".7\"/><rect x=\"15\" y=\"5\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"16\" y=\"5\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"17\" y=\"5\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"16\" y=\"6\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"5\" y=\"7\" width=\"2\" height=\"1\" fill=\"#c9825a\"/><rect x=\"7\" y=\"7\" width=\"1\" height=\"1\" fill=\"#b3cf86\"/><rect x=\"8\" y=\"7\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"9\" y=\"7\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"10\" y=\"7\" width=\"1\" height=\"1\" fill=\"#b3cf86\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"12\" y=\"7\" width=\"1\" height=\"1\" fill=\"#b3cf86\"/><rect x=\"13\" y=\"7\" width=\"1\" height=\"1\" fill=\"#c9825a\"/><rect x=\"14\" y=\"7\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"3\" y=\"8\" width=\"1\" height=\"1\" fill=\"#b3cf86\"/><rect x=\"4\" y=\"8\" width=\"1\" height=\"1\" fill=\"#c9825a\"/><rect x=\"5\" y=\"8\" width=\"2\" height=\"1\" fill=\"#b3cf86\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"8\" y=\"8\" width=\"2\" height=\"1\" fill=\"#b3cf86\"/><rect x=\"10\" y=\"8\" width=\"2\" height=\"1\" fill=\"#c9825a\"/><rect x=\"12\" y=\"8\" width=\"1\" height=\"1\" fill=\"#b3cf86\"/><rect x=\"13\" y=\"8\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"14\" y=\"8\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"15\" y=\"8\" width=\"1\" height=\"1\" fill=\"#b3cf86\"/><rect x=\"16\" y=\"8\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"1\" y=\"9\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"10\" width=\"3\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"10\" width=\"14\" height=\"1\" fill=\"#007074\"/><rect x=\"17\" y=\"10\" width=\"3\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"11\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"11\" width=\"1\" height=\"1\" fill=\"#007074\"/><rect x=\"4\" y=\"11\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"5\" y=\"11\" width=\"12\" height=\"1\" fill=\"#007074\"/><rect x=\"17\" y=\"11\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"12\" width=\"1\" height=\"1\" fill=\"#007074\"/><rect x=\"4\" y=\"12\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"5\" y=\"12\" width=\"12\" height=\"1\" fill=\"#007074\"/><rect x=\"17\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"13\" width=\"14\" height=\"1\" fill=\"#007074\"/><rect x=\"17\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"14\" width=\"14\" height=\"1\" fill=\"#007074\"/><rect x=\"17\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"15\" width=\"14\" height=\"1\" fill=\"#00585b\"/><rect x=\"17\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"16\" width=\"14\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{1} pound tomatillos, husks removed",
+        "{3} poblano chiles, stemmed",
+        "{1} jalapeño, stemmed",
+        "{3} large, peeled garlic cloves",
+        "{3} tablespoons extra-virgin olive oil",
+        "Salt and pepper",
+        "{1} loosely packed cup cilantro leaves and tender stems, plus chopped leaves for garnishing",
+        "{1 1/2} pounds pork shoulder or butt, cut into 1-inch cubes",
+        "{1 1/2} cups finely chopped sweet onion",
+        "{1} teaspoon ground cumin",
+        "{1} teaspoon dried oregano",
+        "{2} cups low-sodium chicken broth",
+        "Cooked rice, for serving"
+      ],
+      "steps": [
+        "Heat broiler on high and set the rack 6 inches from the heat. On a large rimmed sheet pan, combine tomatillos, poblanos, jalapeño, garlic cloves and 1 tablespoon of the oil; season with salt and toss to evenly coat.",
+        "Broil the mixture, turning halfway through, until nicely charred, about 15 minutes.",
+        "Transfer poblano chiles to a small bowl and cover with plastic wrap (or seal in a small resealable bag); let steam for 5 minutes.",
+        "Peel the poblanos and discard skins. In a blender, combine the poblanos, tomatillos, jalapeño and garlic, and scrape in the accumulated juices on the sheet pan. (There is a lot of good flavor in the caramelized juices!) Add the cilantro and purée until smooth.",
+        "Heat oven to 325 degrees.",
+        "In a large Dutch oven, heat the remaining 2 tablespoons oil over medium. Season pork with salt and pepper and add half to the pot. Cook, turning occasionally, until browned all over, 5 minutes. Transfer to a plate and repeat with the remaining pork.",
+        "After all the pork has been browned and removed from the pot, add the onion and cook, stirring occasionally, until softened, 3 minutes. Add cumin and oregano and cook, stirring, until fragrant, 1 minute. Return the pork to the pot (with any accumulated juices), add the broth and tomatillo purée, and season with salt and pepper.",
+        "Bring to a boil, cover and transfer to the oven. Roast until pork is very tender, 1½ hours. Season stew with salt and pepper to taste.",
+        "Divide the pork chile verde among shallow bowls, garnish with chopped cilantro and serve warm, with rice."
+      ]
+    },
+    {
+      "title": "Greek Lemon Potatoes",
+      "intro": "Classic Greek method of roasting peeled potatoes in equal parts olive oil, lemon juice and chicken stock. The potatoes soak up the flavorful liquid, allowing the insides to remain tender while the outsides crisp in the oven’s high heat. You can follow the same method for russet potatoes, though the final result will be less moist.",
+      "category": "Side Dishes",
+      "tags": [
+        "Sides",
+        "Mediterranean"
+      ],
+      "cook_time": "About 1 hour",
+      "servings": "6",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0.5 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Greek Lemon Potatoes\" width=\"400\" height=\"400\"><rect x=\"8\" y=\"7\" width=\"2\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"12\" y=\"7\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"16\" y=\"7\" width=\"2\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"3\" y=\"8\" width=\"2\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"6\" y=\"8\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"8\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"8\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"12\" y=\"8\" width=\"3\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"15\" y=\"8\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"17\" y=\"8\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"1\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"2\" y=\"9\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"9\" width=\"2\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"8\" y=\"9\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"9\" y=\"9\" width=\"2\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"11\" y=\"9\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"13\" y=\"9\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"14\" y=\"9\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"16\" y=\"9\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"17\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"18\" y=\"9\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"0\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"1\" y=\"10\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"4\" y=\"10\" width=\"2\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"7\" y=\"10\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"9\" y=\"10\" width=\"1\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"10\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"11\" y=\"10\" width=\"2\" height=\"1\" fill=\"#fde68a\"/><rect x=\"13\" y=\"10\" width=\"2\" height=\"1\" fill=\"#d9a93f\"/><rect x=\"15\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"17\" y=\"10\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#9ca3af\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{1/2} cup chicken broth or water",
+        "{1/2} cup olive oil",
+        "{1/2} cup freshly squeezed lemon juice (from {3} to {4} large lemons)",
+        "{1} tablespoon kosher salt",
+        "{3} pounds large Yukon Gold potatoes (about {6}), peeled then halved lengthwise and crosswise",
+        "{1} tablespoon dried oregano (optional)",
+        "Flaky salt and black pepper, for serving"
+      ],
+      "steps": [
+        "Heat the oven to 450 degrees. On a rimmed sheet pan, combine the chicken broth, olive oil, lemon juice and kosher salt. Toss the potatoes in the liquid to coat, then arrange the potatoes in an even layer, cut-sides down. Sprinkle the oregano over the potatoes, if using.",
+        "Roast the potatoes, flipping halfway through, until fork-tender, dark brown and crispy on top, 55 to 60 minutes. (If the potatoes are cooked through but not as crispy as you’d like, run them under the broiler for a few minutes.) Sprinkle with flaky salt and black pepper as desired."
+      ]
+    },
+    {
+      "title": "Mushroom Risotto With Peas",
+      "intro": "If you are ever at a loss for what to make for an impromptu dinner party, consider this luxurious mushroom risotto. This dish is fine without peas, too. You’ll get a vibrant dash of green from the parsley added at the end of cooking.",
+      "category": "Main Dishes",
+      "tags": [
+        "Italian",
+        "Vegetarian"
+      ],
+      "cook_time": "About 50 minutes",
+      "servings": "6",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 2 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Mushroom Risotto With Peas\" width=\"400\" height=\"400\"><rect x=\"8\" y=\"4\" width=\"2\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"6\" y=\"5\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"7\" y=\"5\" width=\"1\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"8\" y=\"5\" width=\"2\" height=\"1\" fill=\"#f1e4c6\"/><rect x=\"10\" y=\"5\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"11\" y=\"5\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"13\" y=\"5\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"5\" y=\"6\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"6\" y=\"6\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"6\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"8\" y=\"6\" width=\"1\" height=\"1\" fill=\"#7a5a34\"/><rect x=\"9\" y=\"6\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"10\" y=\"6\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"12\" y=\"6\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"13\" y=\"6\" width=\"2\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"15\" y=\"6\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"3\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"4\" y=\"7\" width=\"2\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"6\" y=\"7\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"8\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"7\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"11\" y=\"7\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"12\" y=\"7\" width=\"1\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"13\" y=\"7\" width=\"2\" height=\"1\" fill=\"#f1e4c6\"/><rect x=\"15\" y=\"7\" width=\"1\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"16\" y=\"7\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"2\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"3\" y=\"8\" width=\"1\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"4\" y=\"8\" width=\"2\" height=\"1\" fill=\"#f1e4c6\"/><rect x=\"6\" y=\"8\" width=\"1\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"8\" y=\"8\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"10\" y=\"8\" width=\"1\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"11\" y=\"8\" width=\"1\" height=\"1\" fill=\"#ffffff\"/><rect x=\"12\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"13\" y=\"8\" width=\"1\" height=\"1\" fill=\"#7a5a34\"/><rect x=\"14\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"15\" y=\"8\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"16\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"17\" y=\"8\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"1\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"4\" y=\"9\" width=\"1\" height=\"1\" fill=\"#7a5a34\"/><rect x=\"5\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"7\" y=\"9\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"8\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"10\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f1e4c6\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"1\" fill=\"#a88b5e\"/><rect x=\"13\" y=\"9\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"14\" y=\"9\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"15\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"16\" y=\"9\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"18\" y=\"9\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"0\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"2\" y=\"10\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"3\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"5\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"6\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"8\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"9\" y=\"10\" width=\"1\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"10\" y=\"10\" width=\"1\" height=\"1\" fill=\"#7a5a34\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"12\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"14\" y=\"10\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"15\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"17\" y=\"10\" width=\"1\" height=\"1\" fill=\"#7fb069\"/><rect x=\"18\" y=\"10\" width=\"2\" height=\"1\" fill=\"#f1d9a0\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"13\" width=\"16\" height=\"1\" fill=\"#ffffff\"/><rect x=\"18\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"14\" width=\"16\" height=\"1\" fill=\"#007074\"/><rect x=\"18\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"2\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"15\" width=\"14\" height=\"1\" fill=\"#ffffff\"/><rect x=\"17\" y=\"15\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"3\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"16\" width=\"12\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"16\" y=\"16\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"4\" y=\"17\" width=\"12\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"7\" y=\"18\" width=\"6\" height=\"1\" fill=\"#e9e2d8\"/><rect x=\"13\" y=\"18\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"6\" y=\"19\" width=\"8\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{6} to {7} cups chicken, vegetable or garlic broth or stock, as needed",
+        "Salt and black pepper",
+        "{2} tablespoons extra-virgin olive oil",
+        "{1/2} cup finely chopped onion, or {2} shallots, minced",
+        "{3/4} to {1} pound wild mushrooms, cleaned if necessary and torn or sliced into smaller pieces if thick (small wild mushrooms should be left whole, mushrooms like maitake can just be separated into small pieces)",
+        "{2} garlic cloves, minced",
+        "{2} teaspoons fresh thyme leaves or chopped sage",
+        "{1 1/2} cups arborio or carnaroli rice",
+        "{1/2} cup dry white wine, such as pinot grigio or sauvignon blanc",
+        "{1} cup frozen peas, thawed (optional)",
+        "{2} tablespoons chopped fresh parsley",
+        "{1/2} cup grated Parmesan cheese, or a mixture of Parmesan and Pecorino Romano"
+      ],
+      "steps": [
+        "Bring stock or broth to a simmer in a saucepan, with a ladle nearby. Make sure stock is well seasoned, and keep it simmering on the stove.",
+        "Heat oil in a wide, heavy nonstick skillet or saucepan over medium heat. Add onions or shallots and cook gently until just tender, 3 to 5 minutes.",
+        "Turn up heat and add mushrooms. Cook, stirring, until they begin to sweat, about 3 minutes, then add garlic and thyme or sage. Cook, stirring, until fragrant, about 30 seconds. Season mushrooms with salt and pepper and continue to cook over medium heat until they are soft. Taste and adjust seasoning.",
+        "Add rice and stir until grains begin to crackle. Add wine and cook, stirring, until wine is no longer visible in pan. Stir in enough simmering stock to just cover the rice. The stock should bubble slowly. Cook, stirring often and vigorously, until stock is just about absorbed. Add another ladleful or two of stock and continue cooking, not too fast and not too slowly, stirring often and adding more stock when rice is almost dry, for 15 minutes.",
+        "Add peas, if using, and continue adding stock and stirring for another 10 minutes. Rice should be tender all the way through but still al dente. Taste now and adjust seasoning.",
+        "Add another ladleful or two of stock to rice. Stir in parsley and Parmesan, and remove from heat. Season with black pepper and serve right away in wide soup bowls or on plates."
+      ],
+      "notes": [
+        "Advance preparation: You can begin up to several hours before serving: proceed with the recipe and cook halfway through Step 4, for about 10 minutes. The rice should still be hard in the middle when you remove it from the heat, and there should not be any liquid in the pan. Spread it in an even layer in the pan or on a baking sheet and keep it away from the heat until you resume cooking. 15 minutes before serving, resume cooking as instructed."
+      ]
+    },
+    {
+      "title": "Cheesy Spinach Bake",
+      "intro": "This baked spinach gratin is similar to creamed spinach but has even more going on. It tastes verdant from so much spinach, sweet with onion and garlic, and sharp and gooey from two aged cheeses. It’s great alongside turkey. To prepare this dish in advance, refrigerate the spinach mixture and the bread crumb topping separately for up to 24 hours before assembling and baking.",
+      "category": "Side Dishes",
+      "tags": [
+        "Sides",
+        "Vegetarian",
+        "Holiday"
+      ],
+      "cook_time": "1 hour, plus thawing the spinach (20 minutes of prep and 40 minutes of cooking)",
+      "servings": "6 to 8",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 1 20 20\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"Cheesy Spinach Bake\" width=\"400\" height=\"400\"><rect x=\"1\" y=\"6\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"5\" y=\"6\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"9\" y=\"6\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"13\" y=\"6\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"17\" y=\"6\" width=\"1\" height=\"1\" fill=\"#facc15\"/><rect x=\"1\" y=\"7\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"3\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"4\" y=\"7\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"6\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"7\" y=\"7\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"9\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"10\" y=\"7\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"12\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"13\" y=\"7\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"15\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"16\" y=\"7\" width=\"2\" height=\"1\" fill=\"#facc15\"/><rect x=\"18\" y=\"7\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"1\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"2\" y=\"8\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"4\" y=\"8\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"5\" y=\"8\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"6\" y=\"8\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"7\" y=\"8\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"8\" y=\"8\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"9\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"10\" y=\"8\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"11\" y=\"8\" width=\"1\" height=\"1\" fill=\"#cf8a1f\"/><rect x=\"12\" y=\"8\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"13\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"14\" y=\"8\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"16\" y=\"8\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"17\" y=\"8\" width=\"1\" height=\"1\" fill=\"#fde68a\"/><rect x=\"1\" y=\"9\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"4\" y=\"9\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"6\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"7\" y=\"9\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"9\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"10\" y=\"9\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"13\" y=\"9\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"15\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"16\" y=\"9\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"18\" y=\"9\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"1\" y=\"10\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"2\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"3\" y=\"10\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"5\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"6\" y=\"10\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"8\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"9\" y=\"10\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"11\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"12\" y=\"10\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"14\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"15\" y=\"10\" width=\"2\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"17\" y=\"10\" width=\"1\" height=\"1\" fill=\"#6b8f3a\"/><rect x=\"18\" y=\"10\" width=\"1\" height=\"1\" fill=\"#3f8f4f\"/><rect x=\"0\" y=\"11\" width=\"20\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"12\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"12\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"13\" width=\"18\" height=\"1\" fill=\"#007074\"/><rect x=\"19\" y=\"13\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"0\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"14\" width=\"18\" height=\"1\" fill=\"#ffffff\"/><rect x=\"19\" y=\"14\" width=\"1\" height=\"1\" fill=\"#0a2f1e\"/><rect x=\"1\" y=\"15\" width=\"18\" height=\"1\" fill=\"#0a2f1e\"/></svg>",
+      "ingredients": [
+        "{4} tablespoons unsalted butter",
+        "{1} large yellow onion or {2} shallots, finely chopped",
+        "{3} garlic cloves, coarsely chopped",
+        "Salt and pepper",
+        "{1/2} cup panko or fresh coarse bread crumbs",
+        "{1} cup/{3} ounces finely grated Parmesan",
+        "{5} (10-ounce) packages frozen chopped spinach, thawed and squeezed dry",
+        "{2} cups ({1} pint) half-and-half (can substitute oat milk)",
+        "{1/4} teaspoon ground nutmeg (optional)",
+        "{1/2} cup/{1 1/2} ounces grated Gruyère or extra-sharp Cheddar"
+      ],
+      "steps": [
+        "Heat the oven to 400 degrees. In a large, ovenproof skillet, melt the butter over medium. Spoon out 1 tablespoon of the butter into a medium bowl. To the skillet, add the onion and garlic, season with salt and pepper, and cook, stirring occasionally, until softened but not browned, 7 to 10 minutes.",
+        "While the onions are sautéing, stir the bread crumbs into the bowl of butter until coated, season with salt and pepper, then stir in half the Parmesan.",
+        "Add the spinach to the skillet and stir until warm and dry, perhaps even sticking to the skillet, 2 to 4 minutes. Turn off the heat. Stir in the half-and-half, remaining Parmesan and the nutmeg (if using), then taste and adjust seasonings with salt and pepper. (If you’d like to bake this dish in a 2½-quart or larger casserole dish rather than directly in the skillet, transfer the spinach now.)",
+        "Top evenly with the Gruyère, then the panko mixture. Bake until golden on top and bubbling around the edges, 20 to 25 minutes."
+      ]
+    }
+  ]
+}

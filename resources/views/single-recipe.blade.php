@@ -32,6 +32,11 @@
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6"/></svg>
         All Recipes
       </a>
+      {{-- Home Screen app only; kept on the device (see recipes.js). --}}
+      <button type="button" class="rd-fav" aria-pressed="false" data-recipe-fav="{{ $recipe['id'] }}">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        Favorite
+      </button>
       <div class="rd-top-actions">
         @if ($hasTabs)
           <a class="rd-ghost" href="#method">Jump to Method</a>

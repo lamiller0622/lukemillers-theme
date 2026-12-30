@@ -1,4 +1,4 @@
-<!doctyp<!doctype html>
+<!doctype html>
 <html {!! language_attributes() !!}>
   <head>
     <meta charset="{{ bloginfo('charset') }}">

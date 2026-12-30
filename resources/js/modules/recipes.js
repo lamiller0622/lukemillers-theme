@@ -1,12 +1,67 @@
-// Recipes: archive filtering (tag chips + search) and the single recipe page
+// Recipes: archive filtering (tag chips or dropdown + search) and the single recipe page
 // (servings scaling, ingredient / step check-off, phone tabs). The markup is
-// rendered by archive-recipe.blade.php and single-recipe.blade.php; nothing
-// here is stored, so every visitor starts from the same page.
+// rendered by archive-recipe.blade.php and single-recipe.blade.php. The only
+// thing stored is the Home Screen app's favorites, and only on the device.
 
 const fold = (s) => String(s || '')
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '')
   .toLowerCase();
+
+/* -------------------------------------------------------------------------
+ | Favorites (Home Screen app only)
+ |
+ | Recipe ids kept in this device's localStorage: private to the person, never
+ | sent to the server, and separate from the site-wide Pinned category. The
+ | heart buttons are in the markup for everyone but only shown, by _recipes.scss,
+ | when the page runs as the Home Screen app (html.is-standalone).
+ | ---------------------------------------------------------------------- */
+
+const FAVORITES_KEY = 'lm:recipe-favorites';
+
+const inApp = () => document.documentElement.classList.contains('is-standalone');
+
+function readFavorites() {
+  try {
+    const ids = JSON.parse(window.localStorage.getItem(FAVORITES_KEY) || '[]');
+    return new Set(Array.isArray(ids) ? ids.map(String) : []);
+  } catch (e) {
+    return new Set(); // storage blocked or unreadable: behave as if there are none
+  }
+}
+
+function writeFavorites(ids) {
+  try {
+    window.localStorage.setItem(FAVORITES_KEY, JSON.stringify([...ids]));
+  } catch (e) { /* storage blocked or full: the choice lasts for this page only */ }
+}
+
+// Wires every heart button under root. onChange(ids) runs after each change and
+// whenever the page is shown again (Back from a recipe to the list).
+function mountFavorites(root, onChange) {
+  const buttons = [...root.querySelectorAll('[data-recipe-fav]')];
+  if (!buttons.length) return;
+
+  let ids = readFavorites();
+
+  function render() {
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(ids.has(b.dataset.recipeFav))));
+    if (onChange) onChange(ids);
+  }
+
+  root.addEventListener('click', (e) => {
+    const button = e.target.closest('[data-recipe-fav]');
+    if (!button) return;
+    const id = button.dataset.recipeFav;
+    ids = readFavorites();
+    if (ids.has(id)) ids.delete(id); else ids.add(id);
+    writeFavorites(ids);
+    render();
+  });
+
+  window.addEventListener('pageshow', () => { ids = readFavorites(); render(); });
+  render();
+}
 
 /* -------------------------------------------------------------------------
  | Archive
@@ -18,15 +73,38 @@ function mountRecipesArchive(root) {
 
   const chipsEl = root.querySelector('[data-recipe-chips]');
   const chips = chipsEl ? [...chipsEl.querySelectorAll('[data-tag]')] : [];
+  const tagSelect = root.querySelector('[data-recipe-tag-select]'); // phones show this instead of the chips
   const search = root.querySelector('[data-recipe-search]');
   const count = root.querySelector('[data-recipe-count]');
   const empty = root.querySelector('[data-recipe-empty]');
 
   const items = [...list.children].map((el) => ({
     el,
+    id: el.dataset.id || '',
     tags: (el.dataset.tags || '').split(' ').filter(Boolean),
     search: fold(el.dataset.search),
   }));
+
+  // Home Screen app: favorites are lifted into their own group above the rest.
+  const favSection = root.querySelector('[data-recipe-favs]');
+  const favList = root.querySelector('[data-recipe-fav-list]');
+  const restTitle = root.querySelector('[data-recipe-rest-title]');
+
+  function showGroups() {
+    if (!favSection || !favList) return;
+    const favShown = items.some((item) => item.el.parentNode === favList && !item.el.hidden);
+    const restShown = items.some((item) => item.el.parentNode === list && !item.el.hidden);
+    favSection.hidden = !favShown;
+    if (restTitle) restTitle.hidden = !(favShown && restShown);
+  }
+
+  function groupFavorites(ids) {
+    if (!favList) return;
+    const grouped = inApp();
+    // Appending in the original order keeps both lists sorted as the page was.
+    items.forEach((item) => (grouped && ids.has(item.id) ? favList : list).appendChild(item.el));
+    showGroups();
+  }
 
   const known = new Set(chips.map((c) => c.dataset.tag));
   const state = { tag: '', q: '' };
@@ -55,31 +133,32 @@ function mountRecipesArchive(root) {
       chip.classList.toggle('rc-chip--on', on);
       chip.setAttribute('aria-pressed', String(on));
     });
+    if (tagSelect) tagSelect.value = state.tag;
 
     if (count) count.textContent = `${shown} ${shown === 1 ? 'recipe' : 'recipes'}`;
     if (empty) empty.hidden = shown !== 0;
+    showGroups();
   }
 
-  function showActiveChip() {
-    const active = chips.find((c) => c.dataset.tag === state.tag);
-    // Only the phone layout scrolls the chips sideways.
-    if (active && chipsEl.scrollWidth > chipsEl.clientWidth) {
-      chipsEl.scrollTo({ left: active.offsetLeft - chipsEl.clientWidth / 2 + active.offsetWidth / 2 });
-    }
+  function chooseTag(tag) {
+    state.tag = known.has(tag) ? tag : '';
+    // Keep the choice in the URL so Back from a recipe returns to the same list.
+    const url = state.tag
+      ? `#tag=${encodeURIComponent(state.tag)}`
+      : window.location.pathname + window.location.search;
+    window.history.replaceState(null, '', url);
+    apply();
   }
 
   if (chipsEl) {
     chipsEl.addEventListener('click', (e) => {
       const chip = e.target.closest('[data-tag]');
-      if (!chip) return;
-      state.tag = chip.dataset.tag;
-      // Keep the choice in the URL so Back from a recipe returns to the same list.
-      const url = state.tag
-        ? `#tag=${encodeURIComponent(state.tag)}`
-        : window.location.pathname + window.location.search;
-      window.history.replaceState(null, '', url);
-      apply();
+      if (chip) chooseTag(chip.dataset.tag);
     });
+  }
+
+  if (tagSelect) {
+    tagSelect.addEventListener('change', () => chooseTag(tagSelect.value));
   }
 
   if (search) {
@@ -90,12 +169,11 @@ function mountRecipesArchive(root) {
   window.addEventListener('hashchange', () => {
     state.tag = tagFromHash();
     apply();
-    showActiveChip();
   });
 
   state.tag = tagFromHash();
   apply();
-  if (state.tag) showActiveChip();
+  mountFavorites(root, groupFavorites);
 }
 
 /* -------------------------------------------------------------------------
@@ -332,6 +410,7 @@ function mountRecipe(root) {
   mountChecklist(root);
   mountTabs(root);
   mountPhotos(root);
+  mountFavorites(root);
 
   const print = root.querySelector('[data-recipe-print]');
   if (print) print.addEventListener('click', () => window.print());
